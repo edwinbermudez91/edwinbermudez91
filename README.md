@@ -107,15 +107,6 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
 ### 👨‍🚀 Kubestronaut, Kubernetes, Linux & Cloud (CNCF / LF / Multi-Cloud)
 > Distinción **Kubestronaut** (**CKA, CKS, CKAD, KCSA, KCNA**) junto a **Istio (ICA)**, **Linux Foundation (LFCS/LFCA)**, **AWS**, **GCP**, **Azure** y **GitHub Actions**.
 
-<div align="center">
-  <a href="https://certdirectory.io/profile/edwinbermudez?utm_source=github&utm_medium=readme">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/edwinbermudez.svg?style=card&theme=dark">
-      <img alt="Edwin Bermúdez on CertDirectory" src="https://certdirectory.io/badge/edwinbermudez.svg?style=card">
-    </picture>
-  </a>
-</div>
-
 <table width="100%">
   <tr>
     <td align="center" width="14.2%">
@@ -274,9 +265,22 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
 
 </details>
 
-<p align="center">
-  <i>👉 Puedes consultar y verificar todas las credenciales e insignias en mi <a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/">Perfil Oficial de Credly</a>.</i>
-</p>
+### 🔍 Verificación Oficial de Credenciales
+
+<div align="center">
+
+<a href="https://certdirectory.io/profile/edwinbermudez?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/edwinbermudez.svg?style=card&theme=dark">
+    <img alt="Edwin Bermúdez on CertDirectory" src="https://certdirectory.io/badge/edwinbermudez.svg?style=card">
+  </picture>
+</a>
+
+<br/><br/>
+
+<i>👉 También puedes consultar y verificar todas las insignias en mi <a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/">Perfil Oficial de Credly</a>.</i>
+
+</div>
 
 ---
 

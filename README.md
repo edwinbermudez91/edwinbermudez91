@@ -301,7 +301,10 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
 ## 📊 Métricas & Actividad en GitHub
 
 <div align="center">
-  <img src="./assets/github-stats.svg" width="100%" alt="GitHub Metrics — @edwinbermudez91" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=edwinbermudez91&theme=tokyonight" height="165" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=edwinbermudez91&theme=tokyonight&hide_border=true&background=0B1120&ring=38BDF8&fire=FDE047&currStreakLabel=38BDF8" height="165" alt="GitHub Streak" />
+  <br/><br/>
+  <img src="./assets/github-stats.svg" width="100%" alt="Métricas de Repositorios y Comunidad — @edwinbermudez91" />
 </div>
 
 ---

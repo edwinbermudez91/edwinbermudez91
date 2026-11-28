@@ -6,6 +6,8 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Edwin_Bermúdez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edwin-bermudez-cuervo)
 [![Instagram](https://img.shields.io/badge/Instagram-@ing.edwinbermudez-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ing.edwinbermudez/)
+[![iximiuz Labs](https://img.shields.io/badge/iximiuz_Labs-Training_K8s-0EA5E9?style=for-the-badge&logo=kubernetes&logoColor=white)](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/)
+[![YouTube](https://img.shields.io/badge/YouTube-@CloudNativeColombia-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CloudNativeColombia)
 [![Credly](https://img.shields.io/badge/Credly-50+_Insignias-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/edwin-harley-bermudez-cuervo/)
 [![Ubicación](https://img.shields.io/badge/📍_Medellín,_Colombia-00C7B7?style=for-the-badge)](https://github.com/edwinbermudez91)
 
@@ -65,18 +67,18 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
       <h3>🚢 <a href="https://github.com/edwinbermudez91/Fundamentos-Kubernetes">Fundamentos-Kubernetes</a></h3>
       <p><b>Workshop práctico de 7 módulos (Semanas 00–06): "De Cero a Capitán en Kubernetes"</b> para Cloud Native Medellín. Cubre Docker, Pods, Deployments, Services y Gateway API, ConfigMaps/Secrets/PV/PVC y StatefulSets, Seguridad/RBAC/NetworkPolicy y Helm, con <i>Retos Rotos</i>, <a href="https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html">Simulador KubeCafé</a>, <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/">labs en iximiuz</a> y <a href="https://github.com/edwinbermudez91/Fundamentos-Kubernetes/blob/main/ASISTENTES.md">ranking de portafolios</a>.</p>
       <p>
-        <img src="https://img.shields.io/github/stars/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Stars" />
-        <img src="https://img.shields.io/github/forks/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Forks" />
-        <img src="https://img.shields.io/badge/Comunidad-+58_Tripulantes-00C7B7?style=flat-square" />
+        <img src="https://img.shields.io/github/stars/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Stars" alt="Stars Fundamentos-Kubernetes" />
+        <img src="https://img.shields.io/github/forks/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Forks" alt="Forks Fundamentos-Kubernetes" />
+        <img src="https://img.shields.io/badge/Comunidad-+58_Tripulantes-00C7B7?style=flat-square" alt="Comunidad +58 Tripulantes" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>🛡️ <a href="https://github.com/edwinbermudez91/blindando-kubernetes">blindando-kubernetes</a></h3>
       <p><b>Seguridad, Hardening y Buenas Prácticas en Kubernetes.</b> Laboratorios y guías prácticas para blindar clústeres y cargas de trabajo: seguridad en contenedores, control de accesos (RBAC), políticas de red, aislamiento y mitigación de vulnerabilidades en entornos Cloud Native.</p>
       <p>
-        <img src="https://img.shields.io/github/stars/edwinbermudez91/blindando-kubernetes?style=flat-square&logo=github&label=Stars" />
-        <img src="https://img.shields.io/github/forks/edwinbermudez91/blindando-kubernetes?style=flat-square&logo=github&label=Forks" />
-        <img src="https://img.shields.io/badge/Focus-K8s_Security_•_Hardening_•_CKS-D32F2F?style=flat-square" />
+        <img src="https://img.shields.io/github/stars/edwinbermudez91/blindando-kubernetes?style=flat-square&logo=github&label=Stars" alt="Stars blindando-kubernetes" />
+        <img src="https://img.shields.io/github/forks/edwinbermudez91/blindando-kubernetes?style=flat-square&logo=github&label=Forks" alt="Forks blindando-kubernetes" />
+        <img src="https://img.shields.io/badge/Focus-K8s_Security_•_Hardening_•_CKS-D32F2F?style=flat-square" alt="Focus Seguridad CKS" />
       </p>
     </td>
   </tr>
@@ -85,16 +87,18 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
       <h3>📊 <a href="https://github.com/edwinbermudez91/labs-observabilidad">labs-observabilidad</a></h3>
       <p><b>Laboratorios prácticos de Observabilidad y Redes Cloud Native.</b> Implementación paso a paso de stacks de monitoreo y networking moderno utilizando <b>Kubernetes, Prometheus, Grafana, Cilium y Gateway API</b>.</p>
       <p>
-        <img src="https://img.shields.io/github/stars/edwinbermudez91/labs-observabilidad?style=flat-square&logo=github&label=Stars" />
-        <img src="https://img.shields.io/badge/Stack-Prometheus_•_Grafana_•_Cilium-F46800?style=flat-square" />
+        <img src="https://img.shields.io/github/stars/edwinbermudez91/labs-observabilidad?style=flat-square&logo=github&label=Stars" alt="Stars labs-observabilidad" />
+        <img src="https://img.shields.io/github/forks/edwinbermudez91/labs-observabilidad?style=flat-square&logo=github&label=Forks" alt="Forks labs-observabilidad" />
+        <img src="https://img.shields.io/badge/Stack-Prometheus_•_Grafana_•_Cilium-F46800?style=flat-square" alt="Stack Prometheus Grafana Cilium" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>🐳 <a href="https://github.com/edwinbermudez91/Capacitacion_Docker-Kubernetes">Capacitacion_Docker-Kubernetes</a></h3>
       <p><b>Material y laboratorios prácticos de capacitación en Contenedores y Orquestación.</b> Guías paso a paso para dominar <b>Docker, Docker Compose y Kubernetes</b> desde los fundamentos hasta despliegues reales.</p>
       <p>
-        <img src="https://img.shields.io/github/stars/edwinbermudez91/Capacitacion_Docker-Kubernetes?style=flat-square&logo=github&label=Stars" />
-        <img src="https://img.shields.io/badge/Stack-Docker_•_Kubernetes-2496ED?style=flat-square" />
+        <img src="https://img.shields.io/github/stars/edwinbermudez91/Capacitacion_Docker-Kubernetes?style=flat-square&logo=github&label=Stars" alt="Stars Capacitacion_Docker-Kubernetes" />
+        <img src="https://img.shields.io/github/forks/edwinbermudez91/Capacitacion_Docker-Kubernetes?style=flat-square&logo=github&label=Forks" alt="Forks Capacitacion_Docker-Kubernetes" />
+        <img src="https://img.shields.io/badge/Stack-Docker_•_Kubernetes-2496ED?style=flat-square" alt="Stack Docker Kubernetes" />
       </p>
     </td>
   </tr>
@@ -297,8 +301,7 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
 ## 📊 Métricas & Actividad en GitHub
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=edwinbermudez91&theme=tokyonight" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=edwinbermudez91&theme=tokyonight&hide_border=true&background=0B1120&ring=38BDF8&fire=FDE047&currStreakLabel=38BDF8" height="165" alt="GitHub Streak" />
+  <img src="./assets/github-stats.svg" width="100%" alt="GitHub Metrics — @edwinbermudez91" />
 </div>
 
 ---

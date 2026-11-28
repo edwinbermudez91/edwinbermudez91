@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 130" width="760" height="130">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="757" height="127" rx="14" fill="url(#bg)" stroke="url(#border)" stroke-width="2"/>
+  <text x="28" y="34" fill="#38BDF8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700">GitHub Metrics — @edwinbermudez91 (Actualizado automáticamente)</text>
+  <line x1="28" y1="46" x2="732" y2="46" stroke="#1E293B" stroke-width="1.5"/>
+  <g font-family="Segoe UI, Ubuntu, sans-serif" text-anchor="middle">
+    <text x="110" y="84" fill="#FDE047" font-size="28" font-weight="800">40</text>
+    <text x="110" y="108" fill="#94A3B8" font-size="13">Stars Totales</text>
+    <text x="290" y="84" fill="#38BDF8" font-size="28" font-weight="800">62</text>
+    <text x="290" y="108" fill="#94A3B8" font-size="13">Forks Totales</text>
+    <text x="470" y="84" fill="#2DD4BF" font-size="28" font-weight="800">66</text>
+    <text x="470" y="108" fill="#94A3B8" font-size="13">Repos Públicos</text>
+    <text x="650" y="84" fill="#F472B6" font-size="28" font-weight="800">10</text>
+    <text x="650" y="108" fill="#94A3B8" font-size="13">Seguidores</text>
+  </g>
+</svg>

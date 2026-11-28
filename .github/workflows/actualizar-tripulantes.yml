@@ -16,7 +16,7 @@ jobs:
       - name: 📥 Clonar perfil
         uses: actions/checkout@v4
 
-      - name: 🔍 Consultar asistentes.json y actualizar README.md
+      - name: 🔍 Consultar asistentes.json y métricas de GitHub
         run: |
           python3 - <<'EOF'
           import json, re, urllib.request
@@ -29,20 +29,52 @@ jobs:
           txt = open("README.md", encoding="utf-8").read()
           new_txt = re.sub(r"\+\d+ participantes", f"+{count} participantes", txt)
           new_txt = re.sub(r"\+\d+_Tripulantes", f"+{count}_Tripulantes", new_txt)
-
           if new_txt != txt:
               open("README.md", "w", encoding="utf-8").write(new_txt)
               print("README.md actualizado.")
-          else:
-              print("Sin cambios en el conteo.")
+
+          user = json.loads(urllib.request.urlopen("https://api.github.com/users/edwinbermudez91", timeout=15).read())
+          repos = json.loads(urllib.request.urlopen("https://api.github.com/users/edwinbermudez91/repos?per_page=100", timeout=15).read())
+          stars = sum(r.get("stargazers_count", 0) for r in repos)
+          forks = sum(r.get("forks_count", 0) for r in repos)
+          public_repos = user.get("public_repos", len(repos))
+          followers = user.get("followers", 0)
+
+          svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 130" width="760" height="130">
+            <defs>
+              <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0B1120"/>
+                <stop offset="100%" stop-color="#172554"/>
+              </linearGradient>
+              <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#38BDF8"/>
+                <stop offset="100%" stop-color="#2DD4BF"/>
+              </linearGradient>
+            </defs>
+            <rect x="1.5" y="1.5" width="757" height="127" rx="14" fill="url(#bg)" stroke="url(#border)" stroke-width="2"/>
+            <text x="28" y="34" fill="#38BDF8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="700">GitHub Metrics — @edwinbermudez91 (Actualizado automáticamente)</text>
+            <line x1="28" y1="46" x2="732" y2="46" stroke="#1E293B" stroke-width="1.5"/>
+            <g font-family="Segoe UI, Ubuntu, sans-serif" text-anchor="middle">
+              <text x="110" y="84" fill="#FDE047" font-size="28" font-weight="800">{stars}</text>
+              <text x="110" y="108" fill="#94A3B8" font-size="13">Stars Totales</text>
+              <text x="290" y="84" fill="#38BDF8" font-size="28" font-weight="800">{forks}</text>
+              <text x="290" y="108" fill="#94A3B8" font-size="13">Forks Totales</text>
+              <text x="470" y="84" fill="#2DD4BF" font-size="28" font-weight="800">{public_repos}</text>
+              <text x="470" y="108" fill="#94A3B8" font-size="13">Repos Públicos</text>
+              <text x="650" y="84" fill="#F472B6" font-size="28" font-weight="800">{followers}</text>
+              <text x="650" y="108" fill="#94A3B8" font-size="13">Seguidores</text>
+            </g>
+          </svg>
+          """
+          open("assets/github-stats.svg", "w", encoding="utf-8").write(svg)
           EOF
 
       - name: 📤 Commit y push si hubo cambios
         run: |
-          if [[ -n "$(git status --porcelain README.md)" ]]; then
+          if [[ -n "$(git status --porcelain README.md assets/github-stats.svg)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md
-            git commit -m "docs(profile): sync workshop participant count [skip ci]"
+            git add README.md assets/github-stats.svg
+            git commit -m "docs(profile): sync workshop count and GitHub metrics [skip ci]"
             git push
           fi

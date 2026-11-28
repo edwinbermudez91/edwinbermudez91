@@ -18,7 +18,7 @@
 Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosistema **Cloud Native**, la seguridad en contenedores, la automatización de infraestructura, la observabilidad avanzada y la educación abierta en tecnología.
 
 - 👨‍🚀 **Kubestronaut (CNCF):** Distinción otorgada por la Cloud Native Computing Foundation por aprobar todas las certificaciones oficiales de Kubernetes (**CKA, CKS, CKAD, KCSA y KCNA**).
-- 👨‍🏫 **Instructor y Mentor en Cloud Native Medellín:** Creador del programa práctico [**De Cero a Capitán en Kubernetes**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes) (+52 participantes), con laboratorios en [**iximiuz Labs**](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/), [**Simulador KubeCafé**](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html), retos de troubleshooting (*Retos Rotos*) y portafolios verificados.
+- 👨‍🏫 **Instructor y Mentor en Cloud Native Medellín:** Creador del programa práctico [**De Cero a Capitán en Kubernetes**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes) (+58 participantes), con laboratorios en [**iximiuz Labs**](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/), [**Simulador KubeCafé**](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html), retos de troubleshooting (*Retos Rotos*) y portafolios verificados.
 - 🔭 **Especialidad Técnica:** Diseño, operación y endurecimiento (*hardening*) de clústeres **Kubernetes**, **Seguridad Cloud Native**, **Redes con Cilium (eBPF) & Gateway API**, **Observabilidad Full-Stack** (Prometheus, Grafana, OpenTelemetry) y **GitOps / CI/CD**.
 - 🤝 **Misión en la Comunidad:** Democratizar el aprendizaje de infraestructura moderna en español, conectando la teoría con escenarios reales de producción.
 
@@ -63,11 +63,11 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
   <tr>
     <td width="50%" valign="top">
       <h3>🚢 <a href="https://github.com/edwinbermudez91/Fundamentos-Kubernetes">Fundamentos-Kubernetes</a></h3>
-      <p><b>Workshop práctico de 6 semanas: "De Cero a Capitán en Kubernetes"</b> para Cloud Native Medellín. Incluye arquitectura, Pods, Deployments, Services, <i>Retos Rotos</i> de troubleshooting, <a href="https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html">Simulador KubeCafé</a>, <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/">labs en iximiuz</a> y <a href="https://github.com/edwinbermudez91/Fundamentos-Kubernetes/blob/main/ASISTENTES.md">ranking de portafolios</a>.</p>
+      <p><b>Workshop práctico de 7 módulos (Semanas 00–06): "De Cero a Capitán en Kubernetes"</b> para Cloud Native Medellín. Cubre Docker, Pods, Deployments, Services y Gateway API, ConfigMaps/Secrets/PV/PVC y StatefulSets, Seguridad/RBAC/NetworkPolicy y Helm, con <i>Retos Rotos</i>, <a href="https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html">Simulador KubeCafé</a>, <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/">labs en iximiuz</a> y <a href="https://github.com/edwinbermudez91/Fundamentos-Kubernetes/blob/main/ASISTENTES.md">ranking de portafolios</a>.</p>
       <p>
         <img src="https://img.shields.io/github/stars/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Stars" />
         <img src="https://img.shields.io/github/forks/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Forks" />
-        <img src="https://img.shields.io/badge/Comunidad-+52_Tripulantes-00C7B7?style=flat-square" />
+        <img src="https://img.shields.io/badge/Comunidad-+58_Tripulantes-00C7B7?style=flat-square" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -289,6 +289,7 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
 - 🏔️ **Capítulo Oficial CNCF:** [Cloud Native Medellín (CNCF Community Groups)](https://ocgroups.dev/cncf/group/2majk4r)
 - 🎮 **Simulador Visual Interactivo:** [KubeCafé Labs en GitHub Pages](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html)
 - 🧪 **Entorno Práctico Online:** [Training en iximiuz Labs (sin instalación local)](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/)
+- 📊 **Diapositivas del Workshop (PDF):** [Presentaciones visuales (Semanas 00–04)](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/tree/main/recursos/diapositivas)
 - 📺 **Grabaciones & Charlas:** [YouTube @CloudNativeColombia](https://www.youtube.com/@CloudNativeColombia)
 
 ---

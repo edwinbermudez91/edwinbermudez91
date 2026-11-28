@@ -1,0 +1,48 @@
+name: 🔄 Actualizar Conteo de Tripulantes
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-tripulantes:
+    name: Sincronizar conteo desde Fundamentos-Kubernetes
+    runs-on: ubuntu-24.04
+    steps:
+      - name: 📥 Clonar perfil
+        uses: actions/checkout@v4
+
+      - name: 🔍 Consultar asistentes.json y actualizar README.md
+        run: |
+          python3 - <<'EOF'
+          import json, re, urllib.request
+
+          url = "https://raw.githubusercontent.com/edwinbermudez91/Fundamentos-Kubernetes/main/asistentes.json"
+          data = json.loads(urllib.request.urlopen(url, timeout=15).read().decode("utf-8"))
+          count = len(data)
+          print(f"Tripulantes detectados: {count}")
+
+          txt = open("README.md", encoding="utf-8").read()
+          new_txt = re.sub(r"\+\d+ participantes", f"+{count} participantes", txt)
+          new_txt = re.sub(r"\+\d+_Tripulantes", f"+{count}_Tripulantes", new_txt)
+
+          if new_txt != txt:
+              open("README.md", "w", encoding="utf-8").write(new_txt)
+              print("README.md actualizado.")
+          else:
+              print("Sin cambios en el conteo.")
+          EOF
+
+      - name: 📤 Commit y push si hubo cambios
+        run: |
+          if [[ -n "$(git status --porcelain README.md)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "docs(profile): sync workshop participant count [skip ci]"
+            git push
+          fi

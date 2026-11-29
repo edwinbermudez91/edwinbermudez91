@@ -8,6 +8,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-@ing.edwinbermudez-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ing.edwinbermudez/)
 [![iximiuz Labs](https://img.shields.io/badge/iximiuz_Labs-Training_K8s-0EA5E9?style=for-the-badge&logo=kubernetes&logoColor=white)](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/)
 [![YouTube](https://img.shields.io/badge/YouTube-@CloudNativeColombia-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CloudNativeColombia)
+[![YouTube Personal](https://img.shields.io/badge/YouTube-@edwinbermudez91-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@edwinbermudez91)
 [![Credly](https://img.shields.io/badge/Credly-50+_Insignias-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/edwin-harley-bermudez-cuervo/)
 [![Ubicación](https://img.shields.io/badge/📍_Medellín,_Colombia-00C7B7?style=for-the-badge)](https://github.com/edwinbermudez91)
 
@@ -300,7 +301,7 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
 - 🎮 **Simulador Visual Interactivo:** [KubeCafé Labs en GitHub Pages](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html)
 - 🧪 **Entorno Práctico Online:** [Training en iximiuz Labs (sin instalación local)](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/)
 - 📊 **Diapositivas del Workshop (PDF):** [Presentaciones visuales (Semanas 00–04)](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/tree/main/recursos/diapositivas)
-- 📺 **Grabaciones & Charlas:** [YouTube @CloudNativeColombia](https://www.youtube.com/@CloudNativeColombia)
+- 📺 **Grabaciones & Charlas:** [YouTube @CloudNativeColombia](https://www.youtube.com/@CloudNativeColombia) · [YouTube Personal @edwinbermudez91](https://www.youtube.com/@edwinbermudez91)
 
 ---
 
@@ -323,6 +324,7 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
 
 [![Cloud Native Medellín](https://img.shields.io/badge/CNCF-Cloud_Native_Medellín-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://ocgroups.dev/cncf/group/2majk4r)
 [![YouTube](https://img.shields.io/badge/YouTube-@CloudNativeColombia-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CloudNativeColombia)
+[![YouTube Personal](https://img.shields.io/badge/YouTube-@edwinbermudez91-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@edwinbermudez91)
 [![Explorar Curso de K8s](https://img.shields.io/badge/Curso_De_Cero_a_Capitán_en_K8s-0EA5E9?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/edwinbermudez91/Fundamentos-Kubernetes)
 [![Únete a la Tripulación](https://img.shields.io/badge/➕_Únete_al_Muro_de_la_Tripulación-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/issues/new?template=registro-asistente.yml)
 

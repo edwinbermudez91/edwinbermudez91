@@ -300,7 +300,7 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
 - 🏔️ **Capítulo Oficial CNCF:** [Cloud Native Medellín (CNCF Community Groups)](https://ocgroups.dev/cncf/group/2majk4r)
 - 🎮 **Simulador Visual Interactivo:** [KubeCafé Labs en GitHub Pages](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html)
 - 🧪 **Entorno Práctico Online:** [Training en iximiuz Labs (sin instalación local)](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/)
-- 📊 **Diapositivas del Workshop (PDF):** [Presentaciones visuales (Semanas 00–04)](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/tree/main/recursos/diapositivas)
+- 📊 **Diapositivas del Workshop (PDF):** [Presentaciones visuales (Semanas 00–05)](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/tree/main/recursos/diapositivas)
 - 📺 **YouTube & Charlas:** [YouTube Principal @edwinbermudez91](https://www.youtube.com/@edwinbermudez91) · [Comunidad @CloudNativeColombia](https://www.youtube.com/@CloudNativeColombia)
 
 ---

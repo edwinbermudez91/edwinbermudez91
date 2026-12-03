@@ -4,6 +4,7 @@
 
 <br/>
 
+[![Profile Views](https://komarev.com/ghpvc/?username=edwinbermudez91&label=PROFILE%20VIEWS&color=800080&style=for-the-badge)](https://github.com/edwinbermudez91)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Edwin_Bermúdez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edwin-bermudez-cuervo)
 [![Instagram](https://img.shields.io/badge/Instagram-@ing.edwinbermudez-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ing.edwinbermudez/)
 [![iximiuz Labs](https://img.shields.io/badge/iximiuz_Labs-Training_K8s-0EA5E9?style=for-the-badge&logo=kubernetes&logoColor=white)](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/)
@@ -300,8 +301,17 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
 - 🏔️ **Capítulo Oficial CNCF:** [Cloud Native Medellín (CNCF Community Groups)](https://ocgroups.dev/cncf/group/2majk4r)
 - 🎮 **Simulador Visual Interactivo:** [KubeCafé Labs en GitHub Pages](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html)
 - 🧪 **Entorno Práctico Online:** [Training en iximiuz Labs (sin instalación local)](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/)
-- 📊 **Diapositivas del Workshop (PDF):** [Presentaciones visuales (Semanas 00–05)](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/tree/main/recursos/diapositivas)
+- 📊 **Diapositivas del Workshop (PDF):** [Presentaciones visuales (Semanas 00–06)](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/tree/main/recursos/diapositivas)
 - 📺 **YouTube & Charlas:** [YouTube Principal @edwinbermudez91](https://www.youtube.com/@edwinbermudez91) · [Comunidad @CloudNativeColombia](https://www.youtube.com/@CloudNativeColombia)
+
+### 📺 Últimas Sesiones en YouTube (@CloudNativeColombia)
+<!-- YOUTUBE:START -->
+- 🎬 [📌Sesión 11: Control de Calidad y Seguridad en KubeCafé: Probes, Resources y RBAC](https://www.youtube.com/watch?v=EthMG36cRjI) (`2026-12-02`)
+- 🎬 [Live with Restream, November 29](https://www.youtube.com/watch?v=O8_Eb2-PcNw) (`2026-11-29`)
+- 🎬 [🚀Sesión 10: Bodega con Memoria, Control de Calidad y Maestros Cafeteros: Volúmenes](https://www.youtube.com/watch?v=8zVfXdADOSo) (`2026-11-27`)
+- 🎬 [Sesión 9: Recetas Secretas y Bodega en KubeCafé: ConfigMaps, Secrets y Volúmenes](https://www.youtube.com/watch?v=zVPJ5xNQJP8) (`2026-11-25`)
+- 🎬 [¡Llega la Sesión 8 a Cloud Native Medellín!](https://www.youtube.com/watch?v=8r0UBkKjS5A) (`2026-11-20`)
+<!-- YOUTUBE:END -->
 
 ---
 

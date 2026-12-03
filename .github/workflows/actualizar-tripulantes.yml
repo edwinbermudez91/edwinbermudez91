@@ -19,7 +19,7 @@ jobs:
       - name: 🔍 Consultar asistentes.json y métricas de GitHub
         run: |
           python3 - <<'EOF'
-          import json, re, urllib.request
+          import json, re, urllib.request, xml.etree.ElementTree as ET
 
           url = "https://raw.githubusercontent.com/edwinbermudez91/Fundamentos-Kubernetes/main/asistentes.json"
           data = json.loads(urllib.request.urlopen(url, timeout=15).read().decode("utf-8"))
@@ -29,6 +29,29 @@ jobs:
           txt = open("README.md", encoding="utf-8").read()
           new_txt = re.sub(r"\+\d+ participantes", f"+{count} participantes", txt)
           new_txt = re.sub(r"\+\d+_Tripulantes", f"+{count}_Tripulantes", new_txt)
+
+          try:
+              yt_url = "https://www.youtube.com/feeds/videos.xml?channel_id=UCOo58VmgfyV_U_dO5jFz8Uw"
+              yt_xml = urllib.request.urlopen(yt_url, timeout=15).read().decode("utf-8")
+              root = ET.fromstring(yt_xml)
+              ns = {"atom": "http://www.w3.org/2005/Atom"}
+              lines = []
+              for entry in root.findall("atom:entry", ns)[:5]:
+                  title = (entry.find("atom:title", ns).text or "").strip().replace("[", "(").replace("]", ")")
+                  link = entry.find("atom:link", ns).attrib["href"]
+                  pub = (entry.find("atom:published", ns).text or "")[:10]
+                  lines.append(f"- 🎬 [{title}]({link}) (`{pub}`)")
+              if lines:
+                  yt_block = "<!-- YOUTUBE:START -->\n" + "\n".join(lines) + "\n<!-- YOUTUBE:END -->"
+                  new_txt = re.sub(
+                      r"<!-- YOUTUBE:START -->[\s\S]*?<!-- YOUTUBE:END -->",
+                      yt_block,
+                      new_txt,
+                  )
+                  print(f"YouTube RSS actualizado ({len(lines)} videos).")
+          except Exception as e:
+              print(f"Advertencia al consultar YouTube RSS: {e}")
+
           if new_txt != txt:
               open("README.md", "w", encoding="utf-8").write(new_txt)
               print("README.md actualizado.")

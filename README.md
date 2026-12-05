@@ -306,11 +306,11 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
 
 ### 📺 Últimas Sesiones en YouTube (@CloudNativeColombia)
 <!-- YOUTUBE:START -->
+- 🎬 [¡Sesión 12! 🚀 Laboratorio Práctico en KubeCafé: Probes, LimitRange, RBAC y Network](https://www.youtube.com/watch?v=2JwMDekDTnw) (`2026-12-04`)
 - 🎬 [📌Sesión 11: Control de Calidad y Seguridad en KubeCafé: Probes, Resources y RBAC](https://www.youtube.com/watch?v=EthMG36cRjI) (`2026-12-02`)
 - 🎬 [Live with Restream, November 29](https://www.youtube.com/watch?v=O8_Eb2-PcNw) (`2026-11-29`)
 - 🎬 [🚀Sesión 10: Bodega con Memoria, Control de Calidad y Maestros Cafeteros: Volúmenes](https://www.youtube.com/watch?v=8zVfXdADOSo) (`2026-11-27`)
 - 🎬 [Sesión 9: Recetas Secretas y Bodega en KubeCafé: ConfigMaps, Secrets y Volúmenes](https://www.youtube.com/watch?v=zVPJ5xNQJP8) (`2026-11-25`)
-- 🎬 [¡Llega la Sesión 8 a Cloud Native Medellín!](https://www.youtube.com/watch?v=8r0UBkKjS5A) (`2026-11-20`)
 <!-- YOUTUBE:END -->
 
 ---

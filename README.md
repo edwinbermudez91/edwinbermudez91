@@ -22,7 +22,7 @@
 Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosistema **Cloud Native**, la seguridad en contenedores, la automatización de infraestructura, la observabilidad avanzada y la educación abierta en tecnología.
 
 - 👨‍🚀 **Kubestronaut (CNCF):** Distinción otorgada por la Cloud Native Computing Foundation por aprobar todas las certificaciones oficiales de Kubernetes (**CKA, CKS, CKAD, KCSA y KCNA**).
-- 👨‍🏫 **Instructor y Mentor en Cloud Native Medellín:** Creador del programa práctico [**De Cero a Capitán en Kubernetes**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes) (+61 participantes), con laboratorios en [**iximiuz Labs**](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/), [**Simulador KubeCafé**](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html), retos de troubleshooting (*Retos Rotos*) y portafolios verificados.
+- 👨‍🏫 **Instructor y Mentor en Cloud Native Medellín:** Creador del programa práctico [**De Cero a Capitán en Kubernetes**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes) (+62 participantes), con laboratorios en [**iximiuz Labs**](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/), [**Simulador KubeCafé**](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html), retos de troubleshooting (*Retos Rotos*) y portafolios verificados.
 - 🔭 **Especialidad Técnica:** Diseño, operación y endurecimiento (*hardening*) de clústeres **Kubernetes**, **Seguridad Cloud Native**, **Redes con Cilium (eBPF) & Gateway API**, **Observabilidad Full-Stack** (Prometheus, Grafana, OpenTelemetry) y **GitOps / CI/CD**.
 - 🤝 **Misión en la Comunidad:** Democratizar el aprendizaje de infraestructura moderna en español, conectando la teoría con escenarios reales de producción.
 
@@ -77,7 +77,7 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
       <p>
         <img src="https://img.shields.io/github/stars/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Stars" alt="Stars Fundamentos-Kubernetes" />
         <img src="https://img.shields.io/github/forks/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Forks" alt="Forks Fundamentos-Kubernetes" />
-        <img src="https://img.shields.io/badge/Comunidad-+61_Tripulantes-00C7B7?style=flat-square" alt="Comunidad +60 Tripulantes" />
+        <img src="https://img.shields.io/badge/Comunidad-+62_Tripulantes-00C7B7?style=flat-square" alt="Comunidad +60 Tripulantes" />
       </p>
     </td>
     <td width="50%" valign="top">

@@ -1,17 +1,21 @@
 <div align="center">
 
-<img src="./assets/banner-perfil.svg" width="100%" alt="Edwin Bermúdez — CNCF Kubestronaut &amp; Senior DevOps/SRE" />
+<img src="./assets/banner-perfil.png" width="100%" alt="Edwin Bermúdez — CNCF Kubestronaut · DevOps &amp; SRE · Kubernetes &amp; Open Source" />
 
-<br/>
+<br/><br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=edwinbermudez91&label=PROFILE%20VIEWS&color=800080&style=for-the-badge)](https://github.com/edwinbermudez91)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Edwin_Bermúdez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edwin-bermudez-cuervo)
-[![Instagram](https://img.shields.io/badge/Instagram-@ing.edwinbermudez-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ing.edwinbermudez/)
-[![iximiuz Labs](https://img.shields.io/badge/iximiuz_Labs-Training_K8s-0EA5E9?style=for-the-badge&logo=kubernetes&logoColor=white)](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/)
-[![YouTube](https://img.shields.io/badge/YouTube-@edwinbermudez91-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@edwinbermudez91)
-[![YouTube Comunidad](https://img.shields.io/badge/YouTube_Comunidad-@CloudNativeColombia-B91C1C?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CloudNativeColombia)
-[![Credly](https://img.shields.io/badge/Credly-50+_Insignias-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/edwin-harley-bermudez-cuervo/)
-[![Ubicación](https://img.shields.io/badge/📍_Medellín,_Colombia-00C7B7?style=for-the-badge)](https://github.com/edwinbermudez91)
+<p align="center">
+  <a href="https://www.linkedin.com/in/edwin-bermudez-cuervo"><img src="https://img.shields.io/badge/LinkedIn-Edwin_Bermúdez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/ing.edwinbermudez/"><img src="https://img.shields.io/badge/Instagram-@ing.edwinbermudez-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.youtube.com/@edwinbermudez91"><img src="https://img.shields.io/badge/YouTube-@edwinbermudez91-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://www.youtube.com/@CloudNativeColombia"><img src="https://img.shields.io/badge/Comunidad-@CloudNativeColombia-B91C1C?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Comunidad" /></a>
+</p>
+<p align="center">
+  <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/"><img src="https://img.shields.io/badge/iximiuz_Labs-Training_K8s-0EA5E9?style=for-the-badge&logo=kubernetes&logoColor=white" alt="iximiuz Labs" /></a>
+  <a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/"><img src="https://img.shields.io/badge/Credly-50+_Insignias-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>
+  <a href="https://komarev.com/ghpvc/?username=edwinbermudez91"><img src="https://komarev.com/ghpvc/?username=edwinbermudez91&label=VISITAS&color=7C3AED&style=for-the-badge" alt="Profile Views" /></a>
+  <a href="https://github.com/edwinbermudez91"><img src="https://img.shields.io/badge/Medellín,_Colombia-00C7B7?style=for-the-badge&logo=cncf&logoColor=white" alt="Medellín, Colombia" /></a>
+</p>
 
 </div>
 
@@ -19,12 +23,12 @@
 
 ## 🚀 Sobre mí
 
-Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosistema **Cloud Native**, la seguridad en contenedores, la automatización de infraestructura, la observabilidad avanzada y la educación abierta en tecnología.
+Soy especialista en **DevOps & Site Reliability Engineering (SRE)**, apasionado por **Kubernetes**, los **proyectos Open Source**, la seguridad en contenedores, la automatización de infraestructura y la educación abierta en tecnología.
 
 - 👨‍🚀 **Kubestronaut (CNCF):** Distinción otorgada por la Cloud Native Computing Foundation por aprobar todas las certificaciones oficiales de Kubernetes (**CKA, CKS, CKAD, KCSA y KCNA**).
-- 👨‍🏫 **Instructor y Mentor en Cloud Native Medellín:** Creador del programa práctico [**De Cero a Capitán en Kubernetes**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes) (+63 participantes), con laboratorios en [**iximiuz Labs**](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/), [**Simulador KubeCafé**](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html), retos de troubleshooting (*Retos Rotos*) y portafolios verificados.
-- 🔭 **Especialidad Técnica:** Diseño, operación y endurecimiento (*hardening*) de clústeres **Kubernetes**, **Seguridad Cloud Native**, **Redes con Cilium (eBPF) & Gateway API**, **Observabilidad Full-Stack** (Prometheus, Grafana, OpenTelemetry) y **GitOps / CI/CD**.
-- 🤝 **Misión en la Comunidad:** Democratizar el aprendizaje de infraestructura moderna en español, conectando la teoría con escenarios reales de producción.
+- ❤️ **Pasión por Kubernetes & Open Source:** Creador de laboratorios abiertos, simuladores interactivos y herramientas prácticas para compartir conocimiento real con la comunidad Cloud Native.
+- 👨‍🏫 **Instructor y Mentor en Cloud Native Medellín:** Creador del programa práctico [**De Cero a Capitán en Kubernetes**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes), con [**Proyecto Final KubeCafé Express**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/tree/main/proyecto-final), laboratorios en [**iximiuz Labs**](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/), [**Simulador KubeCafé**](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html) y [**Panel Interactivo 360°**](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/panel-interactivo-kubecafe.html).
+- 🔭 **Especialidades Técnicas (DevOps & SRE):** Arquitectura, operación y *hardening* de clústeres **Kubernetes**, **Seguridad Cloud Native**, **Redes con Cilium (eBPF) & Gateway API**, **Observabilidad** (Prometheus, Grafana, OpenTelemetry) y **GitOps / CI/CD** (Argo CD, Helm, Harbor).
 
 ---
 
@@ -73,7 +77,7 @@ Soy **Senior DevOps & Site Reliability Engineer (SRE)** apasionado por el ecosis
   <tr>
     <td width="50%" valign="top">
       <h3>🚢 <a href="https://github.com/edwinbermudez91/Fundamentos-Kubernetes">Fundamentos-Kubernetes</a></h3>
-      <p><b>Workshop práctico de 7 módulos (Semanas 00–06): "De Cero a Capitán en Kubernetes"</b> para Cloud Native Medellín. Cubre Docker, Pods, Deployments, Services y Gateway API, ConfigMaps/Secrets/PV/PVC y StatefulSets, Seguridad/RBAC/NetworkPolicy y Helm, con <i>Retos Rotos</i>, <a href="https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html">Simulador KubeCafé</a>, <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/">labs en iximiuz</a> y <a href="https://github.com/edwinbermudez91/Fundamentos-Kubernetes/blob/main/ASISTENTES.md">ranking de portafolios</a>.</p>
+      <p><b>Workshop práctico de 7 módulos + Proyecto Final KubeCafé Express ("De Cero a Capitán en Kubernetes")</b> para Cloud Native Medellín. Integra Docker, Harbor, StatefulSets, Cilium/Gateway API, NetworkPolicy Zero Trust, Helm, Argo CD y Prometheus + Grafana con <a href="https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html">Simulador KubeCafé</a> y <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/">labs en iximiuz</a>.</p>
       <p>
         <img src="https://img.shields.io/github/stars/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Stars" alt="Stars Fundamentos-Kubernetes" />
         <img src="https://img.shields.io/github/forks/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Forks" alt="Forks Fundamentos-Kubernetes" />

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="204" height="30" role="img" aria-label="CNCF: CLOUD NATIVE MEDELLÍN">
+  <defs><clipPath id="r"><rect width="204" height="30" rx="6" fill="#fff"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="45" height="30" fill="#0D1317"/>
+    <rect x="45" width="159" height="30" fill="#0D9488"/>
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.0" font-weight="700">
+    <text x="22.5" y="19.2">CNCF</text>
+    <text x="124.5" y="19.2">CLOUD NATIVE MEDELLÍN</text>
+  </g>
+</svg>

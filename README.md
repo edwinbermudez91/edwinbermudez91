@@ -5,16 +5,16 @@
 <br/><br/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/edwin-bermudez-cuervo"><img src="https://img.shields.io/badge/LinkedIn-Edwin_Bermúdez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/ing.edwinbermudez/"><img src="https://img.shields.io/badge/Instagram-@ing.edwinbermudez-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.youtube.com/@edwinbermudez91"><img src="https://img.shields.io/badge/YouTube-@edwinbermudez91-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://www.youtube.com/@CloudNativeColombia"><img src="https://img.shields.io/badge/Comunidad-@CloudNativeColombia-B91C1C?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Comunidad" /></a>
+  <a href="https://www.linkedin.com/in/edwin-bermudez-cuervo"><img src="./assets/badge-linkedin.svg" height="28" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/ing.edwinbermudez/"><img src="./assets/badge-instagram.svg" height="28" alt="Instagram" /></a>
+  <a href="https://www.youtube.com/@edwinbermudez91"><img src="./assets/badge-youtube.svg" height="28" alt="YouTube" /></a>
+  <a href="https://www.youtube.com/@CloudNativeColombia"><img src="./assets/badge-comunidad.svg" height="28" alt="YouTube Comunidad" /></a>
 </p>
 <p align="center">
-  <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/"><img src="https://img.shields.io/badge/iximiuz_Labs-Training_K8s-0EA5E9?style=for-the-badge&logo=kubernetes&logoColor=white" alt="iximiuz Labs" /></a>
-  <a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/"><img src="https://img.shields.io/badge/Credly-50+_Insignias-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly" /></a>
-  <a href="https://komarev.com/ghpvc/?username=edwinbermudez91"><img src="https://komarev.com/ghpvc/?username=edwinbermudez91&label=VISITAS&color=7C3AED&style=for-the-badge" alt="Profile Views" /></a>
-  <a href="https://github.com/edwinbermudez91"><img src="https://img.shields.io/badge/Medellín,_Colombia-00C7B7?style=for-the-badge&logo=cncf&logoColor=white" alt="Medellín, Colombia" /></a>
+  <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/"><img src="./assets/badge-iximiuz.svg" height="28" alt="iximiuz Labs" /></a>
+  <a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/"><img src="./assets/badge-credly.svg" height="28" alt="Credly" /></a>
+  <a href="https://github.com/edwinbermudez91"><img src="./assets/badge-ubicacion.svg" height="28" alt="Medellín, Colombia" /></a>
+  <a href="https://komarev.com/ghpvc/?username=edwinbermudez91"><img src="https://komarev.com/ghpvc/?username=edwinbermudez91&label=VISITAS&color=0D9488&style=for-the-badge" height="28" alt="Profile Views" /></a>
 </p>
 
 </div>
@@ -215,7 +215,7 @@ Soy especialista en **DevOps & Site Reliability Engineering (SRE)**, apasionado 
 </table>
 
 <details>
-<summary>🏅 <b>Ver +8 certificaciones adicionales (Red Hat, GitHub Foundations y Cilium eBPF)</b></summary>
+<summary><img src="./assets/pill-desplegar.svg" height="20" align="absmiddle" alt="Desplegar" /> &nbsp;🏅 <b>Ver +8 certificaciones adicionales (Red Hat, GitHub Foundations y Cilium eBPF)</b></summary>
 
 <br/>
 
@@ -312,7 +312,6 @@ Soy especialista en **DevOps & Site Reliability Engineering (SRE)**, apasionado 
 <!-- YOUTUBE:START -->
 - 🎬 [¡Sesión 12! 🚀 Laboratorio Práctico en KubeCafé: Probes, LimitRange, RBAC y Network](https://www.youtube.com/watch?v=2JwMDekDTnw) (`2026-12-04`)
 - 🎬 [📌Sesión 11: Control de Calidad y Seguridad en KubeCafé: Probes, Resources y RBAC](https://www.youtube.com/watch?v=EthMG36cRjI) (`2026-12-02`)
-- 🎬 [Live with Restream, November 29](https://www.youtube.com/watch?v=O8_Eb2-PcNw) (`2026-11-29`)
 - 🎬 [🚀Sesión 10: Bodega con Memoria, Control de Calidad y Maestros Cafeteros: Volúmenes](https://www.youtube.com/watch?v=8zVfXdADOSo) (`2026-11-27`)
 - 🎬 [Sesión 9: Recetas Secretas y Bodega en KubeCafé: ConfigMaps, Secrets y Volúmenes](https://www.youtube.com/watch?v=zVPJ5xNQJP8) (`2026-11-25`)
 <!-- YOUTUBE:END -->
@@ -322,8 +321,8 @@ Soy especialista en **DevOps & Site Reliability Engineering (SRE)**, apasionado 
 ## 📊 Métricas & Actividad en GitHub
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=edwinbermudez91&theme=tokyonight" height="165" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=edwinbermudez91&theme=tokyonight&hide_border=true&background=0B1120&ring=38BDF8&fire=FDE047&currStreakLabel=38BDF8" height="165" alt="GitHub Streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=edwinbermudez91&theme=github_dark" height="165" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=edwinbermudez91&theme=dark&hide_border=true&background=0D1317&ring=00C7B7&fire=F59E0B&currStreakLabel=00C7B7&currStreakNum=F4F4F5&sideNums=F4F4F5&sideLabels=A8B3B0&dates=7C8B88" height="165" alt="GitHub Streak" />
   <br/><br/>
   <img src="./assets/github-stats.svg" width="100%" alt="Métricas de Repositorios y Comunidad — @edwinbermudez91" />
 </div>
@@ -336,11 +335,15 @@ Soy especialista en **DevOps & Site Reliability Engineering (SRE)**, apasionado 
 
 ¿Quieres aprender **Kubernetes, Seguridad Cloud Native, SRE y Observabilidad** con laboratorios reales o colaborar en eventos y talleres?
 
-[![Cloud Native Medellín](https://img.shields.io/badge/CNCF-Cloud_Native_Medellín-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://ocgroups.dev/cncf/group/2majk4r)
-[![YouTube](https://img.shields.io/badge/YouTube-@edwinbermudez91-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@edwinbermudez91)
-[![YouTube Comunidad](https://img.shields.io/badge/YouTube_Comunidad-@CloudNativeColombia-B91C1C?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CloudNativeColombia)
-[![Explorar Curso de K8s](https://img.shields.io/badge/Curso_De_Cero_a_Capitán_en_K8s-0EA5E9?style=for-the-badge&logo=kubernetes&logoColor=white)](https://github.com/edwinbermudez91/Fundamentos-Kubernetes)
-[![Únete a la Tripulación](https://img.shields.io/badge/➕_Únete_al_Muro_de_la_Tripulación-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/issues/new?template=registro-asistente.yml)
+<p align="center">
+  <a href="https://ocgroups.dev/cncf/group/2majk4r"><img src="./assets/cta-cncf.svg" height="30" alt="CNCF Cloud Native Medellín" /></a>
+  <a href="https://www.youtube.com/@edwinbermudez91"><img src="./assets/cta-youtube.svg" height="30" alt="YouTube @edwinbermudez91" /></a>
+  <a href="https://www.youtube.com/@CloudNativeColombia"><img src="./assets/cta-comunidad.svg" height="30" alt="YouTube Comunidad @CloudNativeColombia" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/edwinbermudez91/Fundamentos-Kubernetes"><img src="./assets/cta-curso.svg" height="30" alt="Curso De Cero a Capitán en K8s" /></a>
+  <a href="https://github.com/edwinbermudez91/Fundamentos-Kubernetes/issues/new?template=registro-asistente.yml"><img src="./assets/cta-unete.svg" height="30" alt="Únete al Muro de la Tripulación" /></a>
+</p>
 
 <sub>⚡ <i>"En la comunidad aprendemos haciendo, rompiendo clústeres y arreglándolos juntos."</i> — Cloud Native Medellín 🏔️☕</sub>
 

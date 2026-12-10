@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="251" height="28" role="img" aria-label="COMUNIDAD: @CLOUDNATIVECOLOMBIA">
+  <defs><clipPath id="r"><rect width="251" height="28" rx="6" fill="#fff"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="86" height="28" fill="#0D1317"/>
+    <rect x="86" width="165" height="28" fill="#C2410C"/>
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.0" font-weight="700">
+    <text x="43.0" y="17.9">COMUNIDAD</text>
+    <text x="168.5" y="17.9">@CLOUDNATIVECOLOMBIA</text>
+  </g>
+</svg>

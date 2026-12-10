@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="30" role="img" aria-label="➕ ÚNETE: AL MURO DE LA TRIPULACIÓN">
+  <defs><clipPath id="r"><rect width="246" height="30" rx="6" fill="#fff"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="63" height="30" fill="#0D1317"/>
+    <rect x="63" width="183" height="30" fill="#00A896"/>
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.0" font-weight="700">
+    <text x="31.5" y="19.2">➕ ÚNETE</text>
+    <text x="154.5" y="19.2">AL MURO DE LA TRIPULACIÓN</text>
+  </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="219" height="28" role="img" aria-label="UBICACIÓN: MEDELLÍN, COLOMBIA">
+  <defs><clipPath id="r"><rect width="219" height="28" rx="6" fill="#fff"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="80" height="28" fill="#0D1317"/>
+    <rect x="80" width="139" height="28" fill="#00A896"/>
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.0" font-weight="700">
+    <text x="40.0" y="17.9">UBICACIÓN</text>
+    <text x="149.5" y="17.9">MEDELLÍN, COLOMBIA</text>
+  </g>
+</svg>

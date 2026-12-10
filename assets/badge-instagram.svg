@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="234" height="28" role="img" aria-label="INSTAGRAM: @ING.EDWINBERMUDEZ">
+  <defs><clipPath id="r"><rect width="234" height="28" rx="6" fill="#fff"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="83" height="28" fill="#0D1317"/>
+    <rect x="83" width="151" height="28" fill="#E05A2B"/>
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.0" font-weight="700">
+    <text x="41.5" y="17.9">INSTAGRAM</text>
+    <text x="158.5" y="17.9">@ING.EDWINBERMUDEZ</text>
+  </g>
+</svg>

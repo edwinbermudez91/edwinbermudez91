@@ -14,38 +14,56 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: 📥 Clonar perfil
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: 🔍 Consultar asistentes.json y métricas de GitHub
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 - <<'EOF'
-          import json, re, urllib.request, xml.etree.ElementTree as ET
+          import json, os, re, urllib.request, xml.etree.ElementTree as ET
 
-          url = "https://raw.githubusercontent.com/edwinbermudez91/Fundamentos-Kubernetes/main/asistentes.json"
-          data = json.loads(urllib.request.urlopen(url, timeout=15).read().decode("utf-8"))
+          def fetch(url, auth=False):
+              headers = {"User-Agent": "edwinbermudez91-profile-sync"}
+              token = os.environ.get("GH_TOKEN")
+              if auth and token:
+                  headers["Authorization"] = f"Bearer {token}"
+                  headers["Accept"] = "application/vnd.github+json"
+              req = urllib.request.Request(url, headers=headers)
+              return urllib.request.urlopen(req, timeout=20).read().decode("utf-8")
+
+          # 1. Conteo de tripulantes desde Fundamentos-Kubernetes
+          data = json.loads(fetch("https://raw.githubusercontent.com/edwinbermudez91/Fundamentos-Kubernetes/main/asistentes.json"))
           count = len(data)
           print(f"Tripulantes detectados: {count}")
 
           txt = open("README.md", encoding="utf-8").read()
           new_txt = re.sub(r"\+\d+ participantes", f"+{count} participantes", txt)
           new_txt = re.sub(r"\+\d+_Tripulantes", f"+{count}_Tripulantes", new_txt)
+          new_txt = re.sub(r"\+\d+ Tripulantes", f"+{count} Tripulantes", new_txt)
 
+          # 2. Últimas sesiones reales de YouTube (se omiten transmisiones de prueba / Restream)
           try:
-              yt_url = "https://www.youtube.com/feeds/videos.xml?channel_id=UCOo58VmgfyV_U_dO5jFz8Uw"
-              yt_xml = urllib.request.urlopen(yt_url, timeout=15).read().decode("utf-8")
+              yt_xml = fetch("https://www.youtube.com/feeds/videos.xml?channel_id=UCOo58VmgfyV_U_dO5jFz8Uw")
               root = ET.fromstring(yt_xml)
               ns = {"atom": "http://www.w3.org/2005/Atom"}
+              ignorar = ("restream", "live with")
               lines = []
-              for entry in root.findall("atom:entry", ns)[:5]:
-                  title = (entry.find("atom:title", ns).text or "").strip().replace("[", "(").replace("]", ")")
+              for entry in root.findall("atom:entry", ns):
+                  title = (entry.find("atom:title", ns).text or "").strip()
+                  if any(w in title.lower() for w in ignorar):
+                      continue
+                  title = title.replace("[", "(").replace("]", ")")
                   link = entry.find("atom:link", ns).attrib["href"]
                   pub = (entry.find("atom:published", ns).text or "")[:10]
                   lines.append(f"- 🎬 [{title}]({link}) (`{pub}`)")
+                  if len(lines) == 5:
+                      break
               if lines:
                   yt_block = "<!-- YOUTUBE:START -->\n" + "\n".join(lines) + "\n<!-- YOUTUBE:END -->"
                   new_txt = re.sub(
                       r"<!-- YOUTUBE:START -->[\s\S]*?<!-- YOUTUBE:END -->",
-                      yt_block,
+                      lambda _m: yt_block,
                       new_txt,
                   )
                   print(f"YouTube RSS actualizado ({len(lines)} videos).")
@@ -56,8 +74,17 @@ jobs:
               open("README.md", "w", encoding="utf-8").write(new_txt)
               print("README.md actualizado.")
 
-          user = json.loads(urllib.request.urlopen("https://api.github.com/users/edwinbermudez91", timeout=15).read())
-          repos = json.loads(urllib.request.urlopen("https://api.github.com/users/edwinbermudez91/repos?per_page=100", timeout=15).read())
+          # 3. Métricas de GitHub (autenticadas con GITHUB_TOKEN y con paginación)
+          user = json.loads(fetch("https://api.github.com/users/edwinbermudez91", auth=True))
+          repos, page = [], 1
+          while True:
+              chunk = json.loads(fetch(f"https://api.github.com/users/edwinbermudez91/repos?per_page=100&page={page}", auth=True))
+              if not chunk:
+                  break
+              repos.extend(chunk)
+              if len(chunk) < 100:
+                  break
+              page += 1
           stars = sum(r.get("stargazers_count", 0) for r in repos)
           forks = sum(r.get("forks_count", 0) for r in repos)
           public_repos = user.get("public_repos", len(repos))
@@ -66,30 +93,30 @@ jobs:
           svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 135" width="820" height="135">
             <defs>
               <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#0B1120"/>
-                <stop offset="100%" stop-color="#172554"/>
+                <stop offset="0%" stop-color="#0D1317"/>
+                <stop offset="100%" stop-color="#111F21"/>
               </linearGradient>
               <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%">
-                <stop offset="0%" stop-color="#38BDF8"/>
-                <stop offset="50%" stop-color="#FDE047"/>
-                <stop offset="100%" stop-color="#2DD4BF"/>
+                <stop offset="0%" stop-color="#00C7B7"/>
+                <stop offset="50%" stop-color="#F59E0B"/>
+                <stop offset="100%" stop-color="#E05A2B"/>
               </linearGradient>
             </defs>
             <rect x="1.5" y="1.5" width="817" height="132" rx="14" fill="url(#bg)" stroke="url(#border)" stroke-width="2"/>
-            <text x="28" y="34" fill="#38BDF8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" font-weight="700">Resumen de Impacto &amp; Comunidad — @edwinbermudez91</text>
-            <text x="792" y="34" fill="#64748B" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" text-anchor="end">Sync diario vía GitHub Actions</text>
-            <line x1="28" y1="46" x2="792" y2="46" stroke="#1E293B" stroke-width="1.5"/>
+            <text x="28" y="34" fill="#00C7B7" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" font-weight="700">Resumen de Impacto &amp; Comunidad — @edwinbermudez91</text>
+            <text x="792" y="34" fill="#7C8B88" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" text-anchor="end">Sync diario vía GitHub Actions</text>
+            <line x1="28" y1="46" x2="792" y2="46" stroke="#1F2D30" stroke-width="1.5"/>
             <g font-family="Segoe UI, Ubuntu, sans-serif" text-anchor="middle">
-              <text x="95" y="86" fill="#FDE047" font-size="28" font-weight="800">{stars}</text>
-              <text x="95" y="110" fill="#94A3B8" font-size="12.5">Stars Totales</text>
-              <text x="252" y="86" fill="#38BDF8" font-size="28" font-weight="800">{forks}</text>
-              <text x="252" y="110" fill="#94A3B8" font-size="12.5">Forks Totales</text>
-              <text x="410" y="86" fill="#2DD4BF" font-size="28" font-weight="800">{public_repos}</text>
-              <text x="410" y="110" fill="#94A3B8" font-size="12.5">Repos Públicos</text>
-              <text x="568" y="86" fill="#F472B6" font-size="28" font-weight="800">{followers}</text>
-              <text x="568" y="110" fill="#94A3B8" font-size="12.5">Seguidores</text>
-              <text x="725" y="86" fill="#34D399" font-size="28" font-weight="800">+{count}</text>
-              <text x="725" y="110" fill="#94A3B8" font-size="12.5">Tripulantes K8s</text>
+              <text x="95" y="86" fill="#F59E0B" font-size="28" font-weight="800">{stars}</text>
+              <text x="95" y="110" fill="#A8B3B0" font-size="12.5">Stars Totales</text>
+              <text x="252" y="86" fill="#00C7B7" font-size="28" font-weight="800">{forks}</text>
+              <text x="252" y="110" fill="#A8B3B0" font-size="12.5">Forks Totales</text>
+              <text x="410" y="86" fill="#E05A2B" font-size="28" font-weight="800">{public_repos}</text>
+              <text x="410" y="110" fill="#A8B3B0" font-size="12.5">Repos Públicos</text>
+              <text x="568" y="86" fill="#D4A373" font-size="28" font-weight="800">{followers}</text>
+              <text x="568" y="110" fill="#A8B3B0" font-size="12.5">Seguidores</text>
+              <text x="725" y="86" fill="#5EEAD4" font-size="28" font-weight="800">+{count}</text>
+              <text x="725" y="110" fill="#A8B3B0" font-size="12.5">Tripulantes K8s</text>
             </g>
           </svg>
           """

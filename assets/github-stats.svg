@@ -21,7 +21,7 @@
     <text x="252" y="110" fill="#94A3B8" font-size="12.5">Forks Totales</text>
     <text x="410" y="86" fill="#2DD4BF" font-size="28" font-weight="800">66</text>
     <text x="410" y="110" fill="#94A3B8" font-size="12.5">Repos Públicos</text>
-    <text x="568" y="86" fill="#F472B6" font-size="28" font-weight="800">10</text>
+    <text x="568" y="86" fill="#F472B6" font-size="28" font-weight="800">11</text>
     <text x="568" y="110" fill="#94A3B8" font-size="12.5">Seguidores</text>
     <text x="725" y="86" fill="#34D399" font-size="28" font-weight="800">+63</text>
     <text x="725" y="110" fill="#94A3B8" font-size="12.5">Tripulantes K8s</text>

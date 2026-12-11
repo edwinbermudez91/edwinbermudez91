@@ -15,15 +15,15 @@
   <text x="792" y="34" fill="#7C8B88" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" text-anchor="end">Sync diario vía GitHub Actions</text>
   <line x1="28" y1="46" x2="792" y2="46" stroke="#1F2D30" stroke-width="1.5"/>
   <g font-family="Segoe UI, Ubuntu, sans-serif" text-anchor="middle">
-    <text x="95" y="86" fill="#F59E0B" font-size="28" font-weight="800">48</text>
+    <text x="95" y="86" fill="#F59E0B" font-size="28" font-weight="800">49</text>
     <text x="95" y="110" fill="#A8B3B0" font-size="12.5">Stars Totales</text>
-    <text x="252" y="86" fill="#00C7B7" font-size="28" font-weight="800">66</text>
+    <text x="252" y="86" fill="#00C7B7" font-size="28" font-weight="800">68</text>
     <text x="252" y="110" fill="#A8B3B0" font-size="12.5">Forks Totales</text>
     <text x="410" y="86" fill="#E05A2B" font-size="28" font-weight="800">66</text>
     <text x="410" y="110" fill="#A8B3B0" font-size="12.5">Repos Públicos</text>
     <text x="568" y="86" fill="#D4A373" font-size="28" font-weight="800">11</text>
     <text x="568" y="110" fill="#A8B3B0" font-size="12.5">Seguidores</text>
-    <text x="725" y="86" fill="#5EEAD4" font-size="28" font-weight="800">+63</text>
+    <text x="725" y="86" fill="#5EEAD4" font-size="28" font-weight="800">+64</text>
     <text x="725" y="110" fill="#A8B3B0" font-size="12.5">Tripulantes K8s</text>
   </g>
 </svg>

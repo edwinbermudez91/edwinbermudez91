@@ -5,14 +5,15 @@
 <br/><br/>
 
 <p align="center">
+  <a href="https://edwinbermudez91.github.io/"><img src="./assets/badge-web.svg" height="28" alt="Portafolio Web" /></a>
   <a href="https://www.linkedin.com/in/edwin-bermudez-cuervo"><img src="./assets/badge-linkedin.svg" height="28" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/ing.edwinbermudez/"><img src="./assets/badge-instagram.svg" height="28" alt="Instagram" /></a>
-  <a href="https://www.youtube.com/@edwinbermudez91"><img src="./assets/badge-youtube.svg" height="28" alt="YouTube" /></a>
-  <a href="https://www.youtube.com/@CloudNativeColombia"><img src="./assets/badge-comunidad.svg" height="28" alt="YouTube Comunidad" /></a>
+  <a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/"><img src="./assets/badge-credly.svg" height="28" alt="Credly" /></a>
+  <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/"><img src="./assets/badge-iximiuz.svg" height="28" alt="iximiuz Labs" /></a>
 </p>
 <p align="center">
-  <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/"><img src="./assets/badge-iximiuz.svg" height="28" alt="iximiuz Labs" /></a>
-  <a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/"><img src="./assets/badge-credly.svg" height="28" alt="Credly" /></a>
+  <a href="https://www.youtube.com/@edwinbermudez91"><img src="./assets/badge-youtube.svg" height="28" alt="YouTube" /></a>
+  <a href="https://www.youtube.com/@CloudNativeColombia"><img src="./assets/badge-comunidad.svg" height="28" alt="YouTube Comunidad" /></a>
+  <a href="https://www.instagram.com/ing.edwinbermudez/"><img src="./assets/badge-instagram.svg" height="28" alt="Instagram" /></a>
   <a href="https://github.com/edwinbermudez91"><img src="./assets/badge-ubicacion.svg" height="28" alt="Medellín, Colombia" /></a>
   <a href="https://komarev.com/ghpvc/?username=edwinbermudez91"><img src="https://komarev.com/ghpvc/?username=edwinbermudez91&label=VISITAS&color=0D9488&style=for-the-badge" height="28" alt="Profile Views" /></a>
 </p>
@@ -25,6 +26,7 @@
 
 Soy especialista en **DevOps & Site Reliability Engineering (SRE)**, apasionado por **Kubernetes**, los **proyectos Open Source**, la seguridad en contenedores, la automatización de infraestructura y la educación abierta en tecnología.
 
+- 🌐 **Portafolio Web:** [**edwinbermudez91.github.io**](https://edwinbermudez91.github.io/) — Proyectos, stack técnico, certificaciones verificables y canales oficiales.
 - 👨‍🚀 **Kubestronaut (CNCF):** Distinción otorgada por la Cloud Native Computing Foundation por aprobar todas las certificaciones oficiales de Kubernetes (**CKA, CKS, CKAD, KCSA y KCNA**).
 - ❤️ **Pasión por Kubernetes & Open Source:** Creador de laboratorios abiertos, simuladores interactivos y herramientas prácticas para compartir conocimiento real con la comunidad Cloud Native.
 - 👨‍🏫 **Instructor y Mentor en Cloud Native Medellín:** Creador del programa práctico [**De Cero a Capitán en Kubernetes**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes), con [**Proyecto Final KubeCafé Express**](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/tree/main/proyecto-final), laboratorios en [**iximiuz Labs**](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/), [**Simulador KubeCafé**](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html) y [**Panel Interactivo 360°**](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/panel-interactivo-kubecafe.html).
@@ -302,6 +304,7 @@ Soy especialista en **DevOps & Site Reliability Engineering (SRE)**, apasionado 
 
 ## 🎙️ Workshops, Comunidad & Recursos Abiertos
 
+- 🌐 **Portafolio Web & Proyectos:** [edwinbermudez91.github.io](https://edwinbermudez91.github.io/)
 - 🏔️ **Capítulo Oficial CNCF:** [Cloud Native Medellín (CNCF Community Groups)](https://ocgroups.dev/cncf/group/2majk4r)
 - 🎮 **Simulador Visual Interactivo:** [KubeCafé Labs en GitHub Pages](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html)
 - 🧪 **Entorno Práctico Online:** [Training en iximiuz Labs (sin instalación local)](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/)

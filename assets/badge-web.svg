@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="234" height="28" role="img" aria-label="WEB: EDWINBERMUDEZ91.GITHUB.IO">
+  <defs><clipPath id="r"><rect width="234" height="28" rx="6" fill="#fff"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect width="46" height="28" fill="#0D1317"/>
+    <rect x="46" width="188" height="28" fill="#0D9488"/>
+  </g>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.0" font-weight="700">
+    <text x="23" y="17.9">WEB</text>
+    <text x="140" y="17.9">EDWINBERMUDEZ91.GITHUB.IO</text>
+  </g>
+</svg>

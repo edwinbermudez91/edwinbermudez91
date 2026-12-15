@@ -10,6 +10,13 @@
   <a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/"><img src="./assets/badge-credly.svg" height="28" alt="Credly" /></a>
   <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/"><img src="./assets/badge-iximiuz.svg" height="28" alt="iximiuz Labs" /></a>
 </p>
+<p align="center">
+  <a href="https://www.youtube.com/@edwinbermudez91"><img src="./assets/badge-youtube.svg" height="28" alt="YouTube" /></a>
+  <a href="https://www.youtube.com/@CloudNativeColombia"><img src="./assets/badge-comunidad.svg" height="28" alt="YouTube Comunidad" /></a>
+  <a href="https://www.instagram.com/ing.edwinbermudez/"><img src="./assets/badge-instagram.svg" height="28" alt="Instagram" /></a>
+  <a href="https://github.com/edwinbermudez91"><img src="./assets/badge-ubicacion.svg" height="28" alt="Medellín, Colombia" /></a>
+  <a href="https://komarev.com/ghpvc/?username=edwinbermudez91"><img src="https://komarev.com/ghpvc/?username=edwinbermudez91&label=VISITAS&color=0D9488&style=for-the-badge" height="28" alt="Profile Views" /></a>
+</p>
 
 </div>
 
@@ -17,9 +24,7 @@
 
 Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y SRE**. Trabajo con Kubernetes, automatización de infraestructura y seguridad de contenedores. En Cloud Native Medellín enseño a desplegar aplicaciones y a investigar qué falla cuando un servicio deja de responder.
 
-[English version](README.en.md) · [Cloud Native Medellín](https://ocgroups.dev/cncf/group/2majk4r) · Medellín, Colombia
-
-![Actividad de los repositorios públicos y participantes del curso](./assets/github-stats.svg)
+[English version](README.en.md) · [Portafolio Web](https://edwinbermudez91.github.io/) · [Cloud Native Medellín](https://ocgroups.dev/cncf/group/2majk4r) · Medellín, Colombia
 
 ## Proyectos destacados
 
@@ -29,6 +34,7 @@ Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y S
 | [📊 Observabilidad y SRE](https://github.com/edwinbermudez91/labs-observabilidad) | Correlaciona métricas, logs y trazas en 18 prácticas y tres proyectos. Calcula el [consumo del presupuesto de error](https://github.com/edwinbermudez91/labs-observabilidad/blob/main/documentacion/10-sre-slos-burn-rate.md) o [diagnostica tres incidentes](https://github.com/edwinbermudez91/labs-observabilidad/blob/main/documentacion/16-gameday.md). |
 | [🛡️ Blindando Kubernetes](https://github.com/edwinbermudez91/blindando-kubernetes) | Aplica el principio de mínimo privilegio con RBAC, aísla cargas con políticas de red y analiza imágenes con Trivy en nueve módulos. |
 | [🔁 Azure DevOps](https://github.com/edwinbermudez91/ado) | Explora una arquitectura híbrida con código en GitLab CE y pipelines en Azure DevOps. |
+| [☁️ AZ-104 Azure Administrator](https://github.com/edwinbermudez91/AZ-104-Azure-Administrator) | Prepárate en 28 días con 15 laboratorios guiados, 24 mapas mentales y prompts interactivos para NotebookLM. |
 | [🐳 Primeros pasos con Docker](https://github.com/edwinbermudez91/Capacitacion_Docker-Kubernetes) | Crea contenedores con Docker, conecta servicios con Compose y prepara tu primer despliegue en Kubernetes. |
 
 ## Especialidades
@@ -38,7 +44,7 @@ Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y S
 - **Automatización y GitOps** · Terraform, Helm, Argo CD y GitHub Actions.
 
 <details>
-<summary>Ver herramientas por especialidad</summary>
+<summary><img src="./assets/pill-desplegar.svg" height="22" align="absmiddle" alt="Desplegar" /> &nbsp;<b>🛠️ Ver herramientas por especialidad</b></summary>
 
 <div align="center">
 
@@ -83,7 +89,7 @@ Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y S
 **CNCF Kubestronaut** · CKA, CKS, CKAD, KCSA y KCNA · [Verificar en Credly](https://www.credly.com/users/edwin-harley-bermudez-cuervo/)
 
 <details>
-<summary>Ver insignias de Kubernetes, Linux, cloud, GitHub y redes</summary>
+<summary><img src="./assets/pill-desplegar.svg" height="22" align="absmiddle" alt="Desplegar" /> &nbsp;<b>🏅 Ver insignias de Kubernetes, Linux, cloud, GitHub y redes</b></summary>
 
 <table width="100%">
   <tr>
@@ -255,19 +261,33 @@ Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y S
 
 </details>
 
+---
+
+## 📊 Métricas & Actividad en GitHub
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=edwinbermudez91&theme=github_dark" height="165" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=edwinbermudez91&theme=dark&hide_border=true&background=0D1317&ring=00C7B7&fire=F59E0B&currStreakLabel=00C7B7&currStreakNum=F4F4F5&sideNums=F4F4F5&sideLabels=A8B3B0&dates=7C8B88" height="165" alt="GitHub Streak" />
+  <br/><br/>
+  <img src="./assets/github-stats.svg" width="100%" alt="Métricas de Repositorios y Comunidad — @edwinbermudez91" />
+</div>
+
+---
+
 ## Comunidad y mentoría
 
 ¿Quieres practicar sin instalar un clúster? Empieza con [Docker y Kubernetes en iximiuz Labs](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/) y consulta las [diapositivas del curso](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/tree/main/recursos/diapositivas).
 
 <details>
-<summary>Últimas sesiones de Cloud Native Colombia en YouTube</summary>
+<summary><img src="./assets/pill-desplegar.svg" height="22" align="absmiddle" alt="Desplegar" /> &nbsp;<b>📺 Últimas sesiones de Cloud Native Colombia en YouTube</b></summary>
 
 <!-- YOUTUBE:START -->
+- 🎬 [Sesión 13 · Empaquetado y Despliegues con Helm (KubeCafé)](https://www.youtube.com/watch?v=1aWNE55lKvY) (`2026-12`)
 - 🎬 [¡Sesión 12! 🚀 Laboratorio Práctico en KubeCafé: Probes, LimitRange, RBAC y Network](https://www.youtube.com/watch?v=2JwMDekDTnw) (`2026-12-04`)
 - 🎬 [📌Sesión 11: Control de Calidad y Seguridad en KubeCafé: Probes, Resources y RBAC](https://www.youtube.com/watch?v=EthMG36cRjI) (`2026-12-02`)
 - 🎬 [🚀Sesión 10: Bodega con Memoria, Control de Calidad y Maestros Cafeteros: Volúmenes](https://www.youtube.com/watch?v=8zVfXdADOSo) (`2026-11-27`)
 - 🎬 [Sesión 9: Recetas Secretas y Bodega en KubeCafé: ConfigMaps, Secrets y Volúmenes](https://www.youtube.com/watch?v=zVPJ5xNQJP8) (`2026-11-25`)
-- 🎬 [¡Llega la Sesión 8 a Cloud Native Medellín!](https://www.youtube.com/watch?v=8r0UBkKjS5A) (`2026-11-20`)
+<!-- YOUTUBE:END -->
 
 </details>
 

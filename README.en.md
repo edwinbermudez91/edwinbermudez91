@@ -14,6 +14,7 @@ The lab guides are in Spanish.
 - [Observability and SRE](https://github.com/edwinbermudez91/labs-observabilidad) — Explore error budgets, correlate metrics with logs and traces, and [diagnose three simulated incidents](https://github.com/edwinbermudez91/labs-observabilidad/blob/main/documentacion/16-gameday.md).
 - [Kubernetes security](https://github.com/edwinbermudez91/blindando-kubernetes) — Practice least privilege, network isolation and container image scanning.
 - [Azure DevOps](https://github.com/edwinbermudez91/ado) — Connect GitLab CE repositories to Azure DevOps pipelines.
+- [AZ-104 Azure Administrator](https://github.com/edwinbermudez91/AZ-104-Azure-Administrator) — 28-day study plan with 15 guided labs, 24 mind maps and NotebookLM prompts.
 - [Docker fundamentals](https://github.com/edwinbermudez91/Capacitacion_Docker-Kubernetes) — Move from local containers to Compose and Kubernetes.
 
 ## Community

@@ -16,7 +16,7 @@ jobs:
       - name: 📥 Clonar perfil
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
-      - name: 🔍 Consultar asistentes.json y métricas de GitHub
+      - name: 🔍 Consultar ranking del curso y métricas de GitHub
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -33,14 +33,14 @@ jobs:
               return urllib.request.urlopen(req, timeout=20).read().decode("utf-8")
 
           # 1. Conteo de tripulantes desde Fundamentos-Kubernetes
-          data = json.loads(fetch("https://raw.githubusercontent.com/edwinbermudez91/Fundamentos-Kubernetes/main/asistentes.json"))
-          count = len(data)
-          print(f"Tripulantes detectados: {count}")
-
+          # El ranking del curso excluye al equipo organizador.
+          course = fetch("https://raw.githubusercontent.com/edwinbermudez91/Fundamentos-Kubernetes/main/README.md")
+          ranking = re.search(r"^## .*Ranking \((\d+) Tripulantes\)", course, re.M)
+          if not ranking:
+              raise ValueError("No se encontró el total en el ranking del curso")
+          count = int(ranking.group(1))
           txt = open("README.md", encoding="utf-8").read()
-          new_txt = re.sub(r"\+\d+ participantes", f"+{count} participantes", txt)
-          new_txt = re.sub(r"\+\d+_Tripulantes", f"+{count}_Tripulantes", new_txt)
-          new_txt = re.sub(r"\+\d+ Tripulantes", f"+{count} Tripulantes", new_txt)
+          new_txt = txt
 
           # 2. Últimas sesiones reales de YouTube (se omiten transmisiones de prueba / Restream)
           try:
@@ -115,7 +115,7 @@ jobs:
               <text x="410" y="110" fill="#A8B3B0" font-size="12.5">Repos Públicos</text>
               <text x="568" y="86" fill="#D4A373" font-size="28" font-weight="800">{followers}</text>
               <text x="568" y="110" fill="#A8B3B0" font-size="12.5">Seguidores</text>
-              <text x="725" y="86" fill="#5EEAD4" font-size="28" font-weight="800">+{count}</text>
+              <text x="725" y="86" fill="#5EEAD4" font-size="28" font-weight="800">{count}</text>
               <text x="725" y="110" fill="#A8B3B0" font-size="12.5">Tripulantes K8s</text>
             </g>
           </svg>

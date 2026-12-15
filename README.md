@@ -20,22 +20,78 @@
 
 </div>
 
+<p align="center">
+  <b>🇪🇸 Español</b> · <a href="README.en.md">🇺🇸 English</a> · <a href="https://edwinbermudez91.github.io/">🌐 Portafolio Web</a> · <a href="https://ocgroups.dev/cncf/group/2majk4r">🏔️ Cloud Native Medellín</a> · 📍 Medellín, Colombia
+</p>
+
 # Hola, soy Edwin Bermúdez
 
 Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y SRE**. Trabajo con Kubernetes, automatización de infraestructura y seguridad de contenedores. En Cloud Native Medellín enseño a desplegar aplicaciones y a investigar qué falla cuando un servicio deja de responder.
 
-[English version](README.en.md) · [Portafolio Web](https://edwinbermudez91.github.io/) · [Cloud Native Medellín](https://ocgroups.dev/cncf/group/2majk4r) · Medellín, Colombia
+## 🌟 Proyectos destacados
 
-## Proyectos destacados
-
-| Proyecto | Qué puedes probar |
-| --- | --- |
-| [☕ Fundamentos de Kubernetes](https://github.com/edwinbermudez91/Fundamentos-Kubernetes) | Despliega KubeCafé Express en siete módulos. Explora el [simulador](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html), el [panel 360°](https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/panel-interactivo-kubecafe.html) o el [proyecto final](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/tree/main/proyecto-final). |
-| [📊 Observabilidad y SRE](https://github.com/edwinbermudez91/labs-observabilidad) | Correlaciona métricas, logs y trazas en 18 prácticas y tres proyectos. Calcula el [consumo del presupuesto de error](https://github.com/edwinbermudez91/labs-observabilidad/blob/main/documentacion/10-sre-slos-burn-rate.md) o [diagnostica tres incidentes](https://github.com/edwinbermudez91/labs-observabilidad/blob/main/documentacion/16-gameday.md). |
-| [🛡️ Blindando Kubernetes](https://github.com/edwinbermudez91/blindando-kubernetes) | Aplica el principio de mínimo privilegio con RBAC, aísla cargas con políticas de red y analiza imágenes con Trivy en nueve módulos. |
-| [🔁 Azure DevOps](https://github.com/edwinbermudez91/ado) | Explora una arquitectura híbrida con código en GitLab CE y pipelines en Azure DevOps. |
-| [☁️ AZ-104 Azure Administrator](https://github.com/edwinbermudez91/AZ-104-Azure-Administrator) | Prepárate en 28 días con 15 laboratorios guiados, 24 mapas mentales y prompts interactivos para NotebookLM. |
-| [🐳 Primeros pasos con Docker](https://github.com/edwinbermudez91/Capacitacion_Docker-Kubernetes) | Crea contenedores con Docker, conecta servicios con Compose y prepara tu primer despliegue en Kubernetes. |
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☕ <a href="https://github.com/edwinbermudez91/Fundamentos-Kubernetes">Fundamentos-Kubernetes</a></h3>
+      <p><b>Workshop práctico de 7 módulos + Proyecto Final KubeCafé Express.</b> Domina Docker, Harbor, Cilium/Gateway API, Helm, Argo CD y Prometheus con <a href="https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/simulador-interactivo-kubernetes.html">Simulador</a>, <a href="https://edwinbermudez91.github.io/Fundamentos-Kubernetes/recursos/panel-interactivo-kubecafe.html">Panel 360°</a> y <a href="https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/">iximiuz Labs</a>.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Stars" alt="Stars Fundamentos-Kubernetes" />
+        <img src="https://img.shields.io/github/forks/edwinbermudez91/Fundamentos-Kubernetes?style=flat-square&logo=github&label=Forks" alt="Forks Fundamentos-Kubernetes" />
+        <img src="https://img.shields.io/badge/K8s-De_Cero_a_Capit%C3%A1n-0D9488?style=flat-square" alt="K8s De Cero a Capitán" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/edwinbermudez91/labs-observabilidad">labs-observabilidad</a></h3>
+      <p><b>Observabilidad Full-Stack, eBPF y SRE en 18 prácticas y 3 proyectos.</b> Correlaciona métricas, logs (Loki) y trazas (Tempo/OTel), calcula <a href="https://github.com/edwinbermudez91/labs-observabilidad/blob/main/documentacion/10-sre-slos-burn-rate.md">SLOs &amp; Error Budget</a> y resuelve el <a href="https://github.com/edwinbermudez91/labs-observabilidad/blob/main/documentacion/16-gameday.md">GameDay</a>.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/edwinbermudez91/labs-observabilidad?style=flat-square&logo=github&label=Stars" alt="Stars labs-observabilidad" />
+        <img src="https://img.shields.io/github/forks/edwinbermudez91/labs-observabilidad?style=flat-square&logo=github&label=Forks" alt="Forks labs-observabilidad" />
+        <img src="https://img.shields.io/badge/SRE-Prometheus_%E2%80%A2_OTel_%E2%80%A2_Hubble-E05A2B?style=flat-square" alt="SRE Observabilidad" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/edwinbermudez91/blindando-kubernetes">blindando-kubernetes</a></h3>
+      <p><b>Seguridad y Hardening en Kubernetes (CKS) en 9 módulos.</b> Aplica mínimo privilegio con RBAC, NetworkPolicies Zero-Trust, escaneo de imágenes con Trivy, Falco, Sealed Secrets y OpenBao.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/edwinbermudez91/blindando-kubernetes?style=flat-square&logo=github&label=Stars" alt="Stars blindando-kubernetes" />
+        <img src="https://img.shields.io/github/forks/edwinbermudez91/blindando-kubernetes?style=flat-square&logo=github&label=Forks" alt="Forks blindando-kubernetes" />
+        <img src="https://img.shields.io/badge/Focus-K8s_Security_%E2%80%A2_CKS-DC2626?style=flat-square" alt="Focus Seguridad CKS" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>☁️ <a href="https://github.com/edwinbermudez91/AZ-104-Azure-Administrator">AZ-104-Azure-Administrator</a></h3>
+      <p><b>Guía práctica en español para certificación Microsoft AZ-104.</b> Plan de 28 días paso a paso desde cero con 15 laboratorios guiados en Azure CLI, Bicep, 24 mapas mentales y prompts para NotebookLM.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/edwinbermudez91/AZ-104-Azure-Administrator?style=flat-square&logo=github&label=Stars" alt="Stars AZ-104" />
+        <img src="https://img.shields.io/github/forks/edwinbermudez91/AZ-104-Azure-Administrator?style=flat-square&logo=github&label=Forks" alt="Forks AZ-104" />
+        <img src="https://img.shields.io/badge/Azure-15_Labs_%E2%80%A2_24_Mapas-0078D4?style=flat-square" alt="Azure 15 Labs 24 Mapas" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔁 <a href="https://github.com/edwinbermudez91/ado">ado</a></h3>
+      <p><b>Arquitectura híbrida GitLab CE + Azure DevOps Pipelines.</b> Guía paso a paso con diagramas para conectar repositorios GitLab locales/autoalojados con CI/CD en Azure DevOps.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/edwinbermudez91/ado?style=flat-square&logo=github&label=Stars" alt="Stars ado" />
+        <img src="https://img.shields.io/github/forks/edwinbermudez91/ado?style=flat-square&logo=github&label=Forks" alt="Forks ado" />
+        <img src="https://img.shields.io/badge/CI%2FCD-GitLab_%E2%80%A2_Azure_DevOps-2563EB?style=flat-square" alt="GitLab Azure DevOps" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐳 <a href="https://github.com/edwinbermudez91/Capacitacion_Docker-Kubernetes">Capacitacion_Docker-Kubernetes</a></h3>
+      <p><b>Primeros pasos prácticos en contenedores y orquestación.</b> Construye imágenes multi-stage con Docker, conecta servicios con Compose y prepara tu primer despliegue en Kubernetes.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/edwinbermudez91/Capacitacion_Docker-Kubernetes?style=flat-square&logo=github&label=Stars" alt="Stars Capacitacion_Docker-Kubernetes" />
+        <img src="https://img.shields.io/github/forks/edwinbermudez91/Capacitacion_Docker-Kubernetes?style=flat-square&logo=github&label=Forks" alt="Forks Capacitacion_Docker-Kubernetes" />
+        <img src="https://img.shields.io/badge/Stack-Docker_%E2%80%A2_Compose_%E2%80%A2_K8s-2496ED?style=flat-square" alt="Stack Docker K8s" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ## Especialidades
 

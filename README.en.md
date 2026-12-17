@@ -120,7 +120,26 @@ I'm an electronics engineer, **CNCF Kubestronaut**, and **DevOps & SRE** special
 
 ## Community & Mentorship
 
-Want to practice in your browser without installing a local cluster? Start with [Docker & Kubernetes on iximiuz Labs](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/) or watch the workshops on [@CloudNativeColombia](https://www.youtube.com/@CloudNativeColombia).
+Want to practice in your browser without installing a local cluster? Start with [Docker & Kubernetes on iximiuz Labs](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/) or watch the recorded workshops on [@edwinbermudez91](https://www.youtube.com/@edwinbermudez91) and [@CloudNativeColombia](https://www.youtube.com/@CloudNativeColombia).
+
+<details>
+<summary><img src="./assets/pill-desplegar.svg" height="22" align="absmiddle" alt="Expand" /> &nbsp;<b>📺 Workshop sessions on YouTube (@edwinbermudez91)</b></summary>
+
+- 🎬 [Session 13 · KubeCafé Franchise Kit: Helm](https://www.youtube.com/watch?v=1aWNE55lKvY)
+- 🎬 [Session 12 · Hands-on Lab: Probes, LimitRange, RBAC & NetworkPolicies](https://www.youtube.com/watch?v=ukfP3ru8oZI)
+- 🎬 [Session 11 · Quality Control & Security: Probes, Resources & RBAC](https://www.youtube.com/watch?v=VeWxXpMb_GU)
+- 🎬 [Session 10 · ConfigMaps, Secrets & Persistent Volumes Lab](https://www.youtube.com/watch?v=9TgZ5Xd8EA0)
+- 🎬 [Session 9 · Secret Recipes & Storage: ConfigMaps, Secrets & Volumes](https://www.youtube.com/watch?v=S1ufWJc2VR4)
+- 🎬 [Session 8 · Advanced Traffic Lab: Gateway API, Canary & Local AI](https://www.youtube.com/watch?v=9M5sjqylqMw)
+- 🎬 [Session 7 · Connecting Everything: Kubernetes Networking & Services](https://www.youtube.com/watch?v=9YwzQ3tPyeg)
+- 🎬 [Session 6 · Deployments Lab: Scale, Update & Keep KubeCafé Running](https://www.youtube.com/watch?v=dyfOd5MhiP8)
+- 🎬 [Session 5 · The Immortal Café: Deployments, Replicas & Self-Healing](https://www.youtube.com/watch?v=n3wK2hJsmEM)
+- 🎬 [Session 4 · Pods Lab: Deploy, Break & Troubleshoot](https://www.youtube.com/watch?v=k-BKF5hXW3s)
+- 🎬 [Session 3 · Brain & Muscles: Understanding Kubernetes Architecture](https://www.youtube.com/watch?v=wGE0L44AUaw)
+- 🎬 [Session 2 · Hands-on Docker Workshop: Containers Without Detours](https://www.youtube.com/watch?v=fATTA7wIA7Q&t=3294s)
+- 🎬 [Session 1 · Docker Without Detours: Package, Run & Deploy](https://www.youtube.com/watch?v=kcOfQfzBeLI)
+
+</details>
 
 <div align="center">
 <p align="center">

@@ -7,9 +7,13 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
+
+concurrency: actualizar-metricas-perfil
 
 jobs:
   sync-tripulantes:
+    if: github.ref == 'refs/heads/main'
     name: Sincronizar conteo desde Fundamentos-Kubernetes
     runs-on: ubuntu-24.04
     steps:
@@ -17,7 +21,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Validar conteo y recuperación ante fallos
-        run: python3 -m unittest discover -s .github/scripts
+        run: python3 -m unittest discover -b -s .github/scripts
 
       - name: 🔍 Consultar ranking del curso y métricas de GitHub
         env:
@@ -122,12 +126,24 @@ jobs:
           open("assets/github-stats.svg", "w", encoding="utf-8").write(svg)
           EOF
 
-      - name: 📤 Commit y push si hubo cambios
+      - name: 📤 Proponer cambios de métricas mediante PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [[ -n "$(git status --porcelain README.md assets/github-stats.svg)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add README.md assets/github-stats.svg
             git commit -m "docs(profile): sync workshop count and GitHub metrics [skip ci]"
-            git push
+            pending=$(gh pr list --base main --state open --author 'app/github-actions' \
+              --json headRefName,url --jq '[.[] | select(.headRefName | startswith("codex/metricas-perfil-"))][0].url // empty')
+            if [[ -n "$pending" ]]; then
+              echo "Ya hay un PR de métricas pendiente de revisión: $pending" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            branch="codex/metricas-perfil-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+            git push origin "HEAD:refs/heads/$branch"
+            gh pr create --base main --head "$branch" \
+              --title "Actualizar métricas y actividad del perfil" \
+              --body "Sincronización de métricas y videos del perfil. Requiere revisión antes de integrar." | tee -a "$GITHUB_STEP_SUMMARY"
           fi

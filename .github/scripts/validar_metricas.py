@@ -62,4 +62,9 @@ if __name__ == "__main__":
         numero = str(candidatos[0]["number"])
     if not numero.isdecimal():
         raise ValueError("Número de PR inválido")
-    validar(api(f"pulls/{numero}"))
+    pr = api(f"pulls/{numero}")
+    if pr["merged"] and pr["base"]["ref"] == "main":
+        git("merge-base", "--is-ancestor", pr["merge_commit_sha"], "HEAD")
+        print(f"PR #{numero} ya integrado en main: {pr['merge_commit_sha']}")
+    else:
+        validar(pr)

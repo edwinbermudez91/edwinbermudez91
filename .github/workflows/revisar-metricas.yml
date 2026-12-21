@@ -67,16 +67,16 @@ jobs:
           PR: ${{ steps.validar.outputs.pr }}
           SHA: ${{ steps.validar.outputs.sha }}
         run: |
-          for intento in {1..8}; do
+          solicitado=false
+          for intento in {1..12}; do
             estado=$(gh pr view "$PR" --json state,reviewDecision,headRefOid \
               --jq '[.state, .reviewDecision, .headRefOid] | join(" ")')
             if [[ "$estado" == "MERGED "*"$SHA" ]]; then exit 0; fi
-            if [[ "$estado" == "OPEN APPROVED $SHA" ]]; then
-              gh pr merge "$PR" --auto --squash --match-head-commit "$SHA"
-              gh pr view "$PR" --json state,autoMergeRequest
-              exit 0
+            if [[ "$estado" == "OPEN APPROVED $SHA" && "$solicitado" == false ]]; then
+              solicitado=true
+              gh pr merge "$PR" --auto --squash --match-head-commit "$SHA" || echo "Verificando si GitHub ya integró el PR"
             fi
             sleep 3
           done
-          echo "::error::GitHub no confirmó una aprobación válida para el commit revisado."
+          echo "::error::GitHub no confirmó la integración para el commit revisado."
           exit 1

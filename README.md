@@ -338,19 +338,11 @@ Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y S
 <summary><img src="./assets/pill-desplegar.svg" height="22" align="absmiddle" alt="Desplegar" /> &nbsp;<b>📺 Sesiones del workshop en mi canal de YouTube (@edwinbermudez91)</b></summary>
 
 <!-- YOUTUBE:START -->
-- 🎬 [Sesión 13 · El Kit de Franquicia de KubeCafé: Helm](https://www.youtube.com/watch?v=1aWNE55lKvY)
-- 🎬 [Sesión 12 · Laboratorio Práctico en KubeCafé: Probes, LimitRange, RBAC y NetworkPolicies](https://www.youtube.com/watch?v=ukfP3ru8oZI)
-- 🎬 [Sesión 11 · Control de Calidad y Seguridad en KubeCafé: Probes, Resources y RBAC](https://www.youtube.com/watch?v=VeWxXpMb_GU)
-- 🎬 [Sesión 10 · Recetas Secretas y Bodega en KubeCafé: ConfigMaps, Secrets y Volúmenes](https://www.youtube.com/watch?v=9TgZ5Xd8EA0)
-- 🎬 [Sesión 9 · Recetas Secretas y Bodega en KubeCafé: ConfigMaps, Secrets y Volúmenes](https://www.youtube.com/watch?v=S1ufWJc2VR4)
-- 🎬 [Sesión 8 · Laboratorio de Tráfico Avanzado: Gateway API, Canary e IA en KubeCafé](https://www.youtube.com/watch?v=9M5sjqylqMw)
-- 🎬 [Sesión 7 · Conectando Todo: Redes en Kubernetes | El Mesero de Barra y el Recepcionista](https://www.youtube.com/watch?v=9YwzQ3tPyeg)
-- 🎬 [Sesión 6 · Laboratorio de Deployments: Escala, Actualiza y Mantén tu Cafetería en Funcionamiento](https://www.youtube.com/watch?v=dyfOd5MhiP8)
-- 🎬 [Sesión 5 · La Cafetería Inmortal: Deployments, Réplicas y Auto-Curación](https://www.youtube.com/watch?v=n3wK2hJsmEM)
-- 🎬 [Sesión 4 · Laboratorio de Pods: Despliega, Rompe y Aprende a Reparar](https://www.youtube.com/watch?v=k-BKF5hXW3s)
-- 🎬 [Sesión 3 · El Cerebro y los Músculos: Entendiendo la Arquitectura de Kubernetes](https://www.youtube.com/watch?v=wGE0L44AUaw)
-- 🎬 [Sesión 2 · Taller práctico de Docker: Contenedores sin rodeos](https://www.youtube.com/watch?v=fATTA7wIA7Q&t=3294s)
-- 🎬 [Sesión 1 · Docker sin Rodeos: Empaqueta, Ejecuta y Despliega sin Complicaciones](https://www.youtube.com/watch?v=kcOfQfzBeLI)
+- 🎬 [¡Llega la Gran Final -  Sesión 13 a Cloud Native Medellín! 🚀](https://www.youtube.com/watch?v=_U0C-bSTh64) (`2026-12-14`)
+- 🎬 [¡Sesión 12! 🚀 Laboratorio Práctico en KubeCafé: Probes, LimitRange, RBAC y Network](https://www.youtube.com/watch?v=2JwMDekDTnw) (`2026-12-04`)
+- 🎬 [📌Sesión 11: Control de Calidad y Seguridad en KubeCafé: Probes, Resources y RBAC](https://www.youtube.com/watch?v=EthMG36cRjI) (`2026-12-02`)
+- 🎬 [🚀Sesión 10: Bodega con Memoria, Control de Calidad y Maestros Cafeteros: Volúmenes](https://www.youtube.com/watch?v=8zVfXdADOSo) (`2026-11-27`)
+- 🎬 [Sesión 9: Recetas Secretas y Bodega en KubeCafé: ConfigMaps, Secrets y Volúmenes](https://www.youtube.com/watch?v=zVPJ5xNQJP8) (`2026-11-25`)
 <!-- YOUTUBE:END -->
 
 </details>

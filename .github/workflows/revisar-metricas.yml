@@ -45,10 +45,10 @@ jobs:
         run: python3 .github/scripts/validar_metricas.py
       - name: Autenticar App revisora
         id: app
-        if: steps.validar.outputs.sha && (inputs.publicar || github.event_name == 'workflow_run') && vars.PROFILE_APP_ID
+        if: steps.validar.outputs.sha && (inputs.publicar || github.event_name == 'workflow_run') && vars.PROFILE_APP_CLIENT_ID
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e
         with:
-          app-id: ${{ vars.PROFILE_APP_ID }}
+          client-id: ${{ vars.PROFILE_APP_CLIENT_ID }}
           private-key: ${{ secrets.PROFILE_APP_PRIVATE_KEY }}
           permission-pull-requests: write
       - name: Aprobar el commit validado
@@ -66,4 +66,17 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ steps.validar.outputs.pr }}
           SHA: ${{ steps.validar.outputs.sha }}
-        run: gh pr merge "$PR" --auto --squash --match-head-commit "$SHA"
+        run: |
+          for intento in {1..8}; do
+            estado=$(gh pr view "$PR" --json state,reviewDecision,headRefOid \
+              --jq '[.state, .reviewDecision, .headRefOid] | join(" ")')
+            if [[ "$estado" == "MERGED "*"$SHA" ]]; then exit 0; fi
+            if [[ "$estado" == "OPEN APPROVED $SHA" ]]; then
+              gh pr merge "$PR" --auto --squash --match-head-commit "$SHA"
+              gh pr view "$PR" --json state,autoMergeRequest
+              exit 0
+            fi
+            sleep 3
+          done
+          echo "::error::GitHub no confirmó una aprobación válida para el commit revisado."
+          exit 1

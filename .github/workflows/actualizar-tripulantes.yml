@@ -62,7 +62,10 @@ jobs:
                   lines.append(f"- 🎬 [{title}]({link}) (`{pub}`)")
                   if len(lines) == 5:
                       break
-              if lines:
+              actual = re.search(r"<!-- YOUTUBE:START -->(.*?)<!-- YOUTUBE:END -->", txt, re.S)
+              if actual and actual[1].count("- 🎬") > len(lines):
+                  print("Se conserva la lista de sesiones porque es más completa que el feed.")
+              elif lines and actual:
                   yt_block = "<!-- YOUTUBE:START -->\n" + "\n".join(lines) + "\n<!-- YOUTUBE:END -->"
                   new_txt = re.sub(
                       r"<!-- YOUTUBE:START -->[\s\S]*?<!-- YOUTUBE:END -->",

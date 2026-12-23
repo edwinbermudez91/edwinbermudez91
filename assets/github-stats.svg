@@ -23,7 +23,7 @@
     <text x="410" y="110" fill="#A8B3B0" font-size="12.5">Repos Públicos</text>
     <text x="568" y="86" fill="#D4A373" font-size="28" font-weight="800">11</text>
     <text x="568" y="110" fill="#A8B3B0" font-size="12.5">Seguidores</text>
-    <text id="tripulantes" x="725" y="86" fill="#5EEAD4" font-size="28" font-weight="800">59</text>
+    <text id="tripulantes" x="725" y="86" fill="#5EEAD4" font-size="28" font-weight="800">60</text>
     <text x="725" y="110" fill="#A8B3B0" font-size="12.5">Tripulantes K8s</text>
   </g>
 </svg>

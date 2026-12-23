@@ -84,12 +84,12 @@ I'm an electronics engineer, **CNCF Kubestronaut**, and **DevOps & SRE** special
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🐳 <a href="https://github.com/edwinbermudez91/Capacitacion_Docker-Kubernetes">Capacitacion_Docker-Kubernetes</a></h3>
-      <p><b>First practical steps in containers and orchestration.</b> Build multi-stage Docker images, wire services with Compose, and prepare your first Kubernetes deployment.</p>
+      <h3>🐙 <a href="https://github.com/edwinbermudez91/argocd">argocd</a></h3>
+      <p><b>GitOps with Argo CD and CAPA exam prep.</b> Deploy an application from Git in a 90-minute workshop and explore Argo Workflows, Rollouts and Events in Spanish-language labs.</p>
       <p>
-        <img src="https://img.shields.io/github/stars/edwinbermudez91/Capacitacion_Docker-Kubernetes?style=flat-square&logo=github&label=Stars" alt="Stars Capacitacion_Docker-Kubernetes" />
-        <img src="https://img.shields.io/github/forks/edwinbermudez91/Capacitacion_Docker-Kubernetes?style=flat-square&logo=github&label=Forks" alt="Forks Capacitacion_Docker-Kubernetes" />
-        <img src="https://img.shields.io/badge/Stack-Docker_%E2%80%A2_Compose_%E2%80%A2_K8s-2496ED?style=flat-square" alt="Stack Docker K8s" />
+        <img src="https://img.shields.io/github/stars/edwinbermudez91/argocd?style=flat-square&logo=github&label=Stars" alt="Stars argocd" />
+        <img src="https://img.shields.io/github/forks/edwinbermudez91/argocd?style=flat-square&logo=github&label=Forks" alt="Forks argocd" />
+        <img src="https://img.shields.io/badge/GitOps-Argo_CD_%E2%80%A2_CAPA-EF7B4D?style=flat-square" alt="GitOps · Argo CD · CAPA" />
       </p>
     </td>
   </tr>

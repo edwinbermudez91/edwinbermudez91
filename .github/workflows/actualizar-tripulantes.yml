@@ -28,7 +28,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 - <<'EOF'
-          import json, os, re, sys, urllib.request, xml.etree.ElementTree as ET
+          import json, os, sys, urllib.request
           sys.path.insert(0, ".github/scripts")
           from tripulantes import obtener_total
 
@@ -42,45 +42,7 @@ jobs:
               return urllib.request.urlopen(req, timeout=20).read().decode("utf-8")
 
           count = obtener_total(fetch)
-          txt = open("README.md", encoding="utf-8").read()
-          new_txt = txt
-
-          # 2. Últimas sesiones reales de YouTube (se omiten transmisiones de prueba / Restream)
-          try:
-              yt_xml = fetch("https://www.youtube.com/feeds/videos.xml?channel_id=UCOo58VmgfyV_U_dO5jFz8Uw")
-              root = ET.fromstring(yt_xml)
-              ns = {"atom": "http://www.w3.org/2005/Atom"}
-              ignorar = ("restream", "live with")
-              lines = []
-              for entry in root.findall("atom:entry", ns):
-                  title = (entry.find("atom:title", ns).text or "").strip()
-                  if any(w in title.lower() for w in ignorar):
-                      continue
-                  title = title.replace("[", "(").replace("]", ")")
-                  link = entry.find("atom:link", ns).attrib["href"]
-                  pub = (entry.find("atom:published", ns).text or "")[:10]
-                  lines.append(f"- 🎬 [{title}]({link}) (`{pub}`)")
-                  if len(lines) == 5:
-                      break
-              actual = re.search(r"<!-- YOUTUBE:START -->(.*?)<!-- YOUTUBE:END -->", txt, re.S)
-              if actual and actual[1].count("- 🎬") > len(lines):
-                  print("Se conserva la lista de sesiones porque es más completa que el feed.")
-              elif lines and actual:
-                  yt_block = "<!-- YOUTUBE:START -->\n" + "\n".join(lines) + "\n<!-- YOUTUBE:END -->"
-                  new_txt = re.sub(
-                      r"<!-- YOUTUBE:START -->[\s\S]*?<!-- YOUTUBE:END -->",
-                      lambda _m: yt_block,
-                      new_txt,
-                  )
-                  print(f"YouTube RSS actualizado ({len(lines)} videos).")
-          except Exception as e:
-              print(f"Advertencia al consultar YouTube RSS: {e}")
-
-          if new_txt != txt:
-              open("README.md", "w", encoding="utf-8").write(new_txt)
-              print("README.md actualizado.")
-
-          # 3. Métricas de GitHub (autenticadas con GITHUB_TOKEN y con paginación)
+          # Métricas de GitHub (autenticadas con GITHUB_TOKEN y con paginación)
           user = json.loads(fetch("https://api.github.com/users/edwinbermudez91", auth=True))
           repos, page = [], 1
           while True:
@@ -129,24 +91,7 @@ jobs:
           open("assets/github-stats.svg", "w", encoding="utf-8").write(svg)
           EOF
 
-      - name: 📤 Proponer cambios de métricas mediante PR
+      - name: Proponer cambios
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          if [[ -n "$(git status --porcelain README.md assets/github-stats.svg)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md assets/github-stats.svg
-            git commit -m "docs(profile): sync workshop count and GitHub metrics [skip ci]"
-            pending=$(gh pr list --base main --state open --author 'app/github-actions' \
-              --json headRefName,url --jq '[.[] | select(.headRefName | startswith("codex/metricas-perfil-"))][0].url // empty')
-            if [[ -n "$pending" ]]; then
-              echo "Ya hay un PR de métricas pendiente de revisión: $pending" >> "$GITHUB_STEP_SUMMARY"
-              exit 0
-            fi
-            branch="codex/metricas-perfil-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
-            git push origin "HEAD:refs/heads/$branch"
-            gh pr create --base main --head "$branch" \
-              --title "Actualizar métricas y actividad del perfil" \
-              --body "Sincronización de métricas y videos del perfil. Requiere revisión antes de integrar." | tee -a "$GITHUB_STEP_SUMMARY"
-          fi
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/proponer.sh metricas

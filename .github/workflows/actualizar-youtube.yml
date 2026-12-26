@@ -1,0 +1,24 @@
+name: Actualizar videos del perfil
+on:
+  schedule:
+    - cron: '30 13 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency: actualizar-youtube-perfil
+jobs:
+  videos:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: 📥 Clonar perfil
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Consultar novedades del canal
+        run: python3 .github/scripts/youtube.py
+      - name: Proponer cambios
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/scripts/proponer.sh youtube

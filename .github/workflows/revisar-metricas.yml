@@ -1,13 +1,17 @@
 name: Revisar métricas del perfil
 on:
   workflow_run:
-    workflows: ["🔄 Actualizar Conteo de Tripulantes"]
+    workflows: ["🔄 Actualizar Conteo de Tripulantes", "Actualizar videos del perfil"]
     branches: [main]
     types: [completed]
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
+    paths: ['README.md', 'README.en.md']
   workflow_dispatch:
     inputs:
       pr:
-        description: Número del PR de métricas
+        description: Número del PR del perfil
         required: true
         type: number
       publicar:
@@ -18,40 +22,77 @@ on:
 permissions:
   contents: write
   pull-requests: write
-concurrency: revisar-metricas-perfil
 
 jobs:
-  revisar:
+  localizar:
     if: >-
       github.repository == 'edwinbermudez91/edwinbermudez91' &&
       github.ref == 'refs/heads/main' &&
-      (github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success')
+      (github.event_name == 'workflow_dispatch' ||
+       (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success') ||
+       (github.event_name == 'pull_request_target' &&
+        github.event.pull_request.user.login == 'edwinbermudez91' &&
+        github.event.pull_request.head.repo.full_name == github.repository &&
+        !github.event.pull_request.draft))
+    runs-on: ubuntu-24.04
+    permissions:
+      pull-requests: read
+      contents: read
+    outputs:
+      pr: ${{ steps.buscar.outputs.pr }}
+    steps:
+      - id: buscar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ inputs.pr || github.event.pull_request.number }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+          ORIGEN: ${{ github.event.workflow_run.name }}
+        run: |
+          if [[ -z "$PR" ]]; then
+            tipo=metricas
+            if [[ "$ORIGEN" == "Actualizar videos del perfil" ]]; then tipo=youtube; fi
+            rama="codex/$tipo-perfil-$RUN_ID-$ATTEMPT"
+            PR=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&base=main&head=edwinbermudez91:$rama" --jq '.[0].number // empty')
+          fi
+          if [[ -z "$PR" ]]; then
+            echo "Sin PR nuevo." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          [[ "$PR" =~ ^[0-9]+$ ]]
+          echo "pr=$PR" >> "$GITHUB_OUTPUT"
+
+  revisar:
+    needs: localizar
+    if: needs.localizar.outputs.pr != ''
+    concurrency: perfil-pr-${{ needs.localizar.outputs.pr }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      # Solo se ejecuta código de main. Las propuestas se leen como objetos Git.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          ref: main
+          ref: refs/heads/main
           fetch-depth: 0
+          persist-credentials: false
       - name: Pruebas de regresión
         run: python3 -m unittest discover -b -s .github/scripts
-      - name: Validar autor, origen y cambios sin ejecutar código del PR
+      - name: Validar autor, origen y cambios
         id: validar
         env:
           GH_TOKEN: ${{ github.token }}
-          PR: ${{ inputs.pr }}
-          RUN_ID: ${{ github.event.workflow_run.id }}
-          ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
-        run: python3 .github/scripts/validar_metricas.py
+          PR: ${{ needs.localizar.outputs.pr }}
+        run: python3 .github/scripts/revisar.py
       - name: Autenticar App revisora
         id: app
-        if: steps.validar.outputs.sha && (inputs.publicar || github.event_name == 'workflow_run') && vars.PROFILE_APP_CLIENT_ID
+        if: steps.validar.outputs.aprobar == 'true' && (inputs.publicar || github.event_name != 'workflow_dispatch')
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e
         with:
           client-id: ${{ vars.PROFILE_APP_CLIENT_ID }}
           private-key: ${{ secrets.PROFILE_APP_PRIVATE_KEY }}
           permission-pull-requests: write
       - name: Aprobar el commit validado
+        id: aprobar
         if: steps.app.outcome == 'success'
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
@@ -59,24 +100,16 @@ jobs:
           SHA: ${{ steps.validar.outputs.sha }}
         run: |
           gh api --silent -X POST "repos/$GITHUB_REPOSITORY/pulls/$PR/reviews" \
-            -f event=APPROVE -f commit_id="$SHA" -f body="Métricas numéricas verificadas en $SHA."
+            -f event=APPROVE -f commit_id="$SHA" -f body="Cambios del perfil verificados en $SHA."
       - name: Integrar respetando las reglas de main
-        if: steps.app.outcome == 'success'
+        id: integrar
+        if: steps.validar.outputs.sha && (inputs.publicar || github.event_name != 'workflow_dispatch')
         env:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ steps.validar.outputs.pr }}
           SHA: ${{ steps.validar.outputs.sha }}
+        run: python3 .github/scripts/integrar.py
+      - name: Resumen
+        if: always()
         run: |
-          solicitado=false
-          for intento in {1..12}; do
-            estado=$(gh pr view "$PR" --json state,reviewDecision,headRefOid \
-              --jq '[.state, .reviewDecision, .headRefOid] | join(" ")')
-            if [[ "$estado" == "MERGED "*"$SHA" ]]; then exit 0; fi
-            if [[ "$estado" == "OPEN APPROVED $SHA" && "$solicitado" == false ]]; then
-              solicitado=true
-              gh pr merge "$PR" --auto --squash --match-head-commit "$SHA" || echo "Verificando si GitHub ya integró el PR"
-            fi
-            sleep 3
-          done
-          echo "::error::GitHub no confirmó la integración para el commit revisado."
-          exit 1
+          echo 'Validación · ${{ steps.validar.outcome }} | Aprobación · ${{ steps.aprobar.outcome }} | Integración · ${{ steps.integrar.outcome }}' >> "$GITHUB_STEP_SUMMARY"

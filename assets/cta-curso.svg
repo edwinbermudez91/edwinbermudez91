@@ -4,7 +4,7 @@
     <rect width="54" height="30" fill="#0D1317"/>
     <rect x="54" width="172" height="30" fill="#E05A2B"/>
   </g>
-  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.0" font-weight="700">
+  <g fill="#FFFFFF" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.0" font-weight="700">
     <text x="27.0" y="19.2">CURSO</text>
     <text x="140.0" y="19.2">DE CERO A CAPITÁN EN K8S</text>
   </g>

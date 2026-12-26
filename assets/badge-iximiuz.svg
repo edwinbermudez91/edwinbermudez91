@@ -4,7 +4,7 @@
     <rect width="95" height="28" fill="#0D1317"/>
     <rect x="95" width="98" height="28" fill="#0F766E"/>
   </g>
-  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.0" font-weight="700">
+  <g fill="#FFFFFF" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.0" font-weight="700">
     <text x="47.5" y="17.9">IXIMIUZ LABS</text>
     <text x="144.0" y="17.9">TRAINING K8S</text>
   </g>

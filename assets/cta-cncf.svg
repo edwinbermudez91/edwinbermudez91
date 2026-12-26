@@ -4,7 +4,7 @@
     <rect width="45" height="30" fill="#0D1317"/>
     <rect x="45" width="159" height="30" fill="#0D9488"/>
   </g>
-  <g fill="#FFFFFF" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10.0" font-weight="700">
+  <g fill="#FFFFFF" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="10.0" font-weight="700">
     <text x="22.5" y="19.2">CNCF</text>
     <text x="124.5" y="19.2">CLOUD NATIVE MEDELLÍN</text>
   </g>

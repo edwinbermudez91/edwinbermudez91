@@ -11,10 +11,10 @@
     </linearGradient>
   </defs>
   <rect x="1.5" y="1.5" width="817" height="132" rx="14" fill="url(#bg)" stroke="url(#border)" stroke-width="2"/>
-  <text x="28" y="34" fill="#00C7B7" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" font-weight="700">Resumen de Impacto &amp; Comunidad — @edwinbermudez91</text>
-  <text x="792" y="34" fill="#7C8B88" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12" text-anchor="end">Sync diario vía GitHub Actions</text>
+  <text x="28" y="34" fill="#00C7B7" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700">Resumen de Impacto &amp; Comunidad — @edwinbermudez91</text>
+  <text x="792" y="34" fill="#7C8B88" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" text-anchor="end">Sync diario vía GitHub Actions</text>
   <line x1="28" y1="46" x2="792" y2="46" stroke="#1F2D30" stroke-width="1.5"/>
-  <g font-family="Segoe UI, Ubuntu, sans-serif" text-anchor="middle">
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" text-anchor="middle">
     <text x="95" y="86" fill="#F59E0B" font-size="28" font-weight="800">50</text>
     <text x="95" y="110" fill="#A8B3B0" font-size="12.5">Stars Totales</text>
     <text x="252" y="86" fill="#00C7B7" font-size="28" font-weight="800">68</text>

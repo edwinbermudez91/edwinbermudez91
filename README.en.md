@@ -28,7 +28,7 @@
 
 I'm an electronics engineer, **CNCF Kubestronaut**, and **DevOps & SRE** specialist. I work on Kubernetes, infrastructure automation, container security, and observability. At [Cloud Native Medellín](https://ocgroups.dev/cncf/group/2majk4r), I teach engineers how to deploy resilient applications and investigate failures in production.
 
-## 🌟 Featured Projects
+<img src="./assets/sec-proyectos-en.svg" width="100%" alt="Featured Projects" />
 
 > *Note: Lab guides inside the repositories are written in Spanish.*
 
@@ -95,19 +95,94 @@ I'm an electronics engineer, **CNCF Kubestronaut**, and **DevOps & SRE** special
   </tr>
 </table>
 
-## Core Specialties
+<img src="./assets/sec-especialidades-en.svg" width="100%" alt="Core Specialties" />
 
 - **Platforms & Networking** · Kubernetes, Cilium, eBPF, and Gateway API.
 - **Reliability & Observability** · SLOs, Prometheus, Grafana, Loki, Tempo, and OpenTelemetry.
 - **Automation & GitOps** · Terraform, Helm, Argo CD, and GitHub Actions.
 
-## Certifications
+<details>
+<summary><img src="./assets/pill-desplegar.svg" height="22" align="absmiddle" alt="Expand" /> &nbsp;<b>🛠️ View tools by specialty</b></summary>
+
+<div align="center">
+
+### ☸️ Containers, Orchestration, Service Mesh & Security (CNCF)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kind](https://img.shields.io/badge/Kind-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Istio](https://img.shields.io/badge/Istio_Service_Mesh-466BB0?style=flat-square&logo=istio&logoColor=white)
+![Cilium](https://img.shields.io/badge/Cilium_&_eBPF-F8C517?style=flat-square&logo=cilium&logoColor=black)
+![Gateway API](https://img.shields.io/badge/Gateway_API-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![cert-manager](https://img.shields.io/badge/cert--manager-326CE5?style=flat-square&logo=letsencrypt&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aquasecurity&logoColor=white)
+![Harbor](https://img.shields.io/badge/Harbor-60B932?style=flat-square&logo=harbor&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama_Local_AI-111827?style=flat-square&logo=ollama&logoColor=white)
+
+### ☁️ Multi-Cloud, Linux & Infrastructure as Code
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Red Hat](https://img.shields.io/badge/Red_Hat_Linux-EE0000?style=flat-square&logo=redhat&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+### 📊 Observability, SRE & GitOps / CI-CD
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
+![ArgoCD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=flat-square&logo=argo&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+
+</div>
+
+</details>
+
+<img src="./assets/sec-certificaciones-en.svg" width="100%" alt="Certifications" />
 
 **CNCF Kubestronaut** · CKA, CKS, CKAD, KCSA & KCNA · [Verify on Credly](https://www.credly.com/users/edwin-harley-bermudez-cuervo/) · [CertDirectory](https://certdirectory.io/profile/edwinbermudez)
 
+<details>
+<summary><img src="./assets/pill-desplegar.svg" height="22" align="absmiddle" alt="Expand" /> &nbsp;<b>🏅 View Kubernetes, Linux, cloud, GitHub &amp; networking badges</b></summary>
+
+<table width="100%">
+  <tr>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/cd6c6449-6814-4613-a2d3-13cf4ac5be4f/image.png" width="95" alt="Kubestronaut" /><br/><sub><b>Kubestronaut</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="95" alt="CKA" /><br/><sub><b>CKA</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/9945dfcb-1cca-4529-85e6-db1be3782210/kubernetes-security-specialist-logo2.png" width="95" alt="CKS" /><br/><sub><b>CKS</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/cc8adc83-1dc6-4d57-8e20-22171247e052/blob" width="95" alt="CKAD" /><br/><sub><b>CKAD</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/67dd8a95-8876-4051-9cb9-3d97c204f85a/image.png" width="95" alt="KCSA" /><br/><sub><b>KCSA</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/f28f1d88-428a-47f6-95b5-7da1dd6c1000/KCNA_badge.png" width="95" alt="KCNA" /><br/><sub><b>KCNA</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/d7d4ddc8-7df8-4c03-9343-507b51e0ef99/image.png" width="95" alt="ICA" /><br/><sub><b>ICA (Istio)</b></sub></a></td>
+  </tr>
+  <tr>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/1677b995-9642-44e2-8961-026f84810bbc/blob" width="95" alt="LFCS" /><br/><sub><b>LFCS</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/a2c14e0a-56cb-4990-809a-23b0850c1f96/Training_Badges_LFCA_for_acclaim.png" width="95" alt="LFCA" /><br/><sub><b>LFCA</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="95" alt="AWS SAA" /><br/><sub><b>AWS SAA</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="95" alt="AWS CP" /><br/><sub><b>AWS CP</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" width="95" alt="GCP ACE" /><br/><sub><b>GCP ACE</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/be8fcaeb-c769-4858-b567-ffaaa73ce8cf/image.png" width="95" alt="Azure AZ-900" /><br/><sub><b>Azure AZ-900</b></sub></a></td>
+    <td align="center" width="14.2%"><a href="https://www.credly.com/users/edwin-harley-bermudez-cuervo/badges" target="_blank"><img src="https://images.credly.com/images/89efc3e7-842b-4790-b09b-9ea5efc71ec3/image.png" width="95" alt="GitHub Actions" /><br/><sub><b>GH Actions</b></sub></a></td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://certdirectory.io/profile/edwinbermudez?utm_source=github&utm_medium=readme">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/edwinbermudez.svg?style=card&theme=dark">
+      <img alt="Edwin Bermúdez on CertDirectory" src="https://certdirectory.io/badge/edwinbermudez.svg?style=card">
+    </picture>
+  </a>
+</div>
+
+</details>
+
 ---
 
-## 📊 GitHub Metrics & Activity
+<img src="./assets/sec-metricas-en.svg" width="100%" alt="GitHub Metrics &amp; Activity" />
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=edwinbermudez91&theme=github_dark" height="165" alt="GitHub Stats" />
@@ -118,7 +193,7 @@ I'm an electronics engineer, **CNCF Kubestronaut**, and **DevOps & SRE** special
 
 ---
 
-## Community & Mentorship
+<img src="./assets/sec-comunidad-en.svg" width="100%" alt="Community &amp; Mentorship" />
 
 Want to practice in your browser without installing a local cluster? Start with [Docker & Kubernetes on iximiuz Labs](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/) or watch the recorded workshops on [@edwinbermudez91](https://www.youtube.com/@edwinbermudez91) and [@CloudNativeColombia](https://www.youtube.com/@CloudNativeColombia).
 

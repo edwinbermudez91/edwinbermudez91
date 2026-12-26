@@ -83,7 +83,7 @@ Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y S
     </td>
     <td width="50%" valign="top">
       <h3>🐙 <a href="https://github.com/edwinbermudez91/argocd">argocd</a></h3>
-      <p><b>GitOps con Argo CD y preparación para la certificación CAPA.</b> Despliega una aplicación desde Git en un taller de 90 minutos y practica con Argo Workflows, Rollouts y Events.</p>
+      <p><b>GitOps con Argo CD y preparación para la certificación CAPA.</b> En 90 minutos, despliega una aplicación desde Git y comprueba que Argo CD indique Synced y Healthy. Practica también con Argo Workflows, Rollouts y Events.</p>
       <p>
         <img src="https://img.shields.io/github/stars/edwinbermudez91/argocd?style=flat-square&logo=github&label=Stars" alt="Stars argocd" />
         <img src="https://img.shields.io/github/forks/edwinbermudez91/argocd?style=flat-square&logo=github&label=Forks" alt="Forks argocd" />

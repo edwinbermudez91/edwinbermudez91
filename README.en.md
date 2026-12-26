@@ -85,7 +85,7 @@ I'm an electronics engineer, **CNCF Kubestronaut**, and **DevOps & SRE** special
     </td>
     <td width="50%" valign="top">
       <h3>🐙 <a href="https://github.com/edwinbermudez91/argocd">argocd</a></h3>
-      <p><b>GitOps with Argo CD and CAPA exam prep.</b> Deploy an application from Git in a 90-minute workshop and explore Argo Workflows, Rollouts and Events in Spanish-language labs.</p>
+      <p><b>GitOps with Argo CD and CAPA exam prep.</b> In 90 minutes, deploy an application from Git and verify that Argo CD reports Synced and Healthy. Explore Argo Workflows, Rollouts and Events in Spanish-language labs.</p>
       <p>
         <img src="https://img.shields.io/github/stars/edwinbermudez91/argocd?style=flat-square&logo=github&label=Stars" alt="Stars argocd" />
         <img src="https://img.shields.io/github/forks/edwinbermudez91/argocd?style=flat-square&logo=github&label=Forks" alt="Forks argocd" />

@@ -28,7 +28,7 @@
 
 Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y SRE**. Trabajo con Kubernetes, automatización de infraestructura y seguridad de contenedores. En Cloud Native Medellín enseño a desplegar aplicaciones y a investigar qué falla cuando un servicio deja de responder.
 
-## 🌟 Proyectos destacados
+<img src="./assets/sec-proyectos-es.svg" width="100%" alt="Proyectos Destacados" />
 
 <table width="100%">
   <tr>
@@ -93,7 +93,7 @@ Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y S
   </tr>
 </table>
 
-## Especialidades
+<img src="./assets/sec-especialidades-es.svg" width="100%" alt="Especialidades" />
 
 - **Plataformas y redes** · Kubernetes, Cilium, eBPF y Gateway API.
 - **Fiabilidad y observabilidad** · SLO, Prometheus, Grafana y OpenTelemetry.
@@ -140,7 +140,7 @@ Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y S
 
 </details>
 
-## Certificaciones
+<img src="./assets/sec-certificaciones-es.svg" width="100%" alt="Certificaciones" />
 
 **CNCF Kubestronaut** · CKA, CKS, CKAD, KCSA y KCNA · [Verificar en Credly](https://www.credly.com/users/edwin-harley-bermudez-cuervo/)
 
@@ -319,7 +319,7 @@ Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y S
 
 ---
 
-## 📊 Métricas & Actividad en GitHub
+<img src="./assets/sec-metricas-es.svg" width="100%" alt="Métricas &amp; Actividad en GitHub" />
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=edwinbermudez91&theme=github_dark" height="165" alt="GitHub Stats" />
@@ -330,7 +330,7 @@ Soy ingeniero electrónico, **CNCF Kubestronaut** y especialista en **DevOps y S
 
 ---
 
-## Comunidad y mentoría
+<img src="./assets/sec-comunidad-es.svg" width="100%" alt="Comunidad y Mentoría" />
 
 ¿Quieres practicar sin instalar un clúster? Empieza con [Docker y Kubernetes en iximiuz Labs](https://labs.iximiuz.com/trainings/fundamentos-de-docker-y-kubernetes-2ae16ea8/) y consulta las [diapositivas del curso](https://github.com/edwinbermudez91/Fundamentos-Kubernetes/tree/main/recursos/diapositivas).
 

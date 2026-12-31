@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-perfil-v3.png" width="100%" alt="Edwin Bermúdez — CNCF Kubestronaut · DevOps &amp; SRE · Kubernetes &amp; Open Source" />
+<img src="./assets/banner-perfil-v4.png" width="100%" alt="Edwin Bermúdez — CNCF Kubestronaut · DevOps &amp; SRE · Kubernetes and multicloud in Medellín with two cats and a lion" />
 
 <br/><br/>
 
